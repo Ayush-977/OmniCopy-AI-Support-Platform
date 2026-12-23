@@ -1,0 +1,39 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements-dev.txt
+
+      - name: Compile Python modules
+        run: python -m compileall -q app frontend tests
+
+      - name: Run tests
+        run: pytest -q
+      - name: Test local search and browser workflows
+        run: |
+          python -m evaluation.benchmark --out /tmp/local.json
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+          python tests/ui_smoke.py
+      - name: Check production Compose structure
+        run: |
+          DOMAIN=test.invalid POSTGRES_PASSWORD=test SECRET_KEY=test GROQ_API_KEY=test METRICS_TOKEN=test GRAFANA_PASSWORD=test docker compose -f compose.production.yml --profile monitoring config --quiet

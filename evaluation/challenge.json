@@ -1,0 +1,5403 @@
+{
+  "queries": 120,
+  "summary": {
+    "Auto": {
+      "recall_at_5": 0.9017,
+      "precision_at_5": 0.9017,
+      "mrr_at_5": 0.9729
+    },
+    "Original keyword": {
+      "recall_at_5": 0.6933,
+      "precision_at_5": 0.6933,
+      "mrr_at_5": 0.8411
+    },
+    "MiniLM": {
+      "recall_at_5": 0.9,
+      "precision_at_5": 0.9,
+      "mrr_at_5": 0.9688
+    }
+  },
+  "rows": [
+    {
+      "method": "Auto",
+      "query": "Google lets me select my company account then takes me back to login",
+      "label": "sso",
+      "hits": [
+        "34",
+        "83",
+        "64",
+        "53",
+        "5"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Google lets me select my company account then takes me back to login",
+      "label": "sso",
+      "hits": [
+        "64",
+        "5",
+        "53",
+        "34",
+        "83"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Google lets me select my company account then takes me back to login",
+      "label": "sso",
+      "hits": [
+        "34",
+        "83",
+        "64",
+        "53",
+        "5"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Single sign-on keeps restarting at the account picker",
+      "label": "sso",
+      "hits": [
+        "64",
+        "5",
+        "83",
+        "34",
+        "53"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Single sign-on keeps restarting at the account picker",
+      "label": "sso",
+      "hits": [
+        "64",
+        "34",
+        "5",
+        "83",
+        "53"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Single sign-on keeps restarting at the account picker",
+      "label": "sso",
+      "hits": [
+        "64",
+        "5",
+        "83",
+        "34",
+        "53"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "I keep ending up at the login page after Google accepts my credentials",
+      "label": "sso",
+      "hits": [
+        "64",
+        "34",
+        "5",
+        "53",
+        "83"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "I keep ending up at the login page after Google accepts my credentials",
+      "label": "sso",
+      "hits": [
+        "53",
+        "64",
+        "115",
+        "56",
+        "5"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "I keep ending up at the login page after Google accepts my credentials",
+      "label": "sso",
+      "hits": [
+        "64",
+        "34",
+        "5",
+        "53",
+        "83"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Company identity redirect never gets past the sign in screen",
+      "label": "sso",
+      "hits": [
+        "83",
+        "34",
+        "64",
+        "5",
+        "53"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Company identity redirect never gets past the sign in screen",
+      "label": "sso",
+      "hits": [
+        "39",
+        "64",
+        "50",
+        "34",
+        "5"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "MiniLM",
+      "query": "Company identity redirect never gets past the sign in screen",
+      "label": "sso",
+      "hits": [
+        "83",
+        "34",
+        "64",
+        "5",
+        "53"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Work login through Google circles back to the start every time",
+      "label": "sso",
+      "hits": [
+        "5",
+        "64",
+        "53",
+        "83",
+        "34"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Work login through Google circles back to the start every time",
+      "label": "sso",
+      "hits": [
+        "64",
+        "5",
+        "53",
+        "34",
+        "83"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Work login through Google circles back to the start every time",
+      "label": "sso",
+      "hits": [
+        "5",
+        "64",
+        "53",
+        "83",
+        "34"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "I forgot my password and the reset message never comes",
+      "label": "reset",
+      "hits": [
+        "77",
+        "39",
+        "1",
+        "87",
+        "113"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "Original keyword",
+      "query": "I forgot my password and the reset message never comes",
+      "label": "reset",
+      "hits": [
+        "39",
+        "87",
+        "113",
+        "77",
+        "1"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "I forgot my password and the reset message never comes",
+      "label": "reset",
+      "hits": [
+        "77",
+        "39",
+        "1",
+        "87",
+        "113"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "Auto",
+      "query": "I requested account recovery twice but spam and inbox are empty",
+      "label": "reset",
+      "hits": [
+        "39",
+        "113",
+        "87",
+        "22",
+        "50"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "I requested account recovery twice but spam and inbox are empty",
+      "label": "reset",
+      "hits": [
+        "39",
+        "50",
+        "22",
+        "87",
+        "113"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "I requested account recovery twice but spam and inbox are empty",
+      "label": "reset",
+      "hits": [
+        "39",
+        "113",
+        "87",
+        "22",
+        "50"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "No password assistance email from your site",
+      "label": "reset",
+      "hits": [
+        "39",
+        "87",
+        "113",
+        "93",
+        "98"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "No password assistance email from your site",
+      "label": "reset",
+      "hits": [
+        "39",
+        "87",
+        "113",
+        "52",
+        "77"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "No password assistance email from your site",
+      "label": "reset",
+      "hits": [
+        "39",
+        "87",
+        "113",
+        "93",
+        "98"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "The forgot-password button says sent but I received nothing",
+      "label": "reset",
+      "hits": [
+        "39",
+        "87",
+        "77",
+        "98",
+        "113"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "The forgot-password button says sent but I received nothing",
+      "label": "reset",
+      "hits": [
+        "77",
+        "39",
+        "1",
+        "98",
+        "87"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "MiniLM",
+      "query": "The forgot-password button says sent but I received nothing",
+      "label": "reset",
+      "hits": [
+        "39",
+        "87",
+        "77",
+        "98",
+        "113"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Reset instructions never reached my mailbox",
+      "label": "reset",
+      "hits": [
+        "87",
+        "39",
+        "113",
+        "22",
+        "50"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Reset instructions never reached my mailbox",
+      "label": "reset",
+      "hits": [
+        "39",
+        "87",
+        "113",
+        "77",
+        "50"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Reset instructions never reached my mailbox",
+      "label": "reset",
+      "hits": [
+        "87",
+        "39",
+        "113",
+        "22",
+        "50"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "The reset password link says it has expired even if opened instantly",
+      "label": "expiry",
+      "hits": [
+        "77",
+        "1",
+        "111",
+        "93",
+        "98"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "The reset password link says it has expired even if opened instantly",
+      "label": "expiry",
+      "hits": [
+        "77",
+        "1",
+        "111",
+        "23",
+        "39"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "The reset password link says it has expired even if opened instantly",
+      "label": "expiry",
+      "hits": [
+        "77",
+        "1",
+        "111",
+        "93",
+        "98"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "My recovery email arrived but the URL is no longer valid",
+      "label": "expiry",
+      "hits": [
+        "113",
+        "22",
+        "39",
+        "50",
+        "87"
+      ],
+      "recall_at_5": 0.0,
+      "precision_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "method": "Original keyword",
+      "query": "My recovery email arrived but the URL is no longer valid",
+      "label": "expiry",
+      "hits": [
+        "39",
+        "50",
+        "22",
+        "87",
+        "113"
+      ],
+      "recall_at_5": 0.0,
+      "precision_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "method": "MiniLM",
+      "query": "My recovery email arrived but the URL is no longer valid",
+      "label": "expiry",
+      "hits": [
+        "113",
+        "22",
+        "39",
+        "50",
+        "87"
+      ],
+      "recall_at_5": 0.0,
+      "precision_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "method": "Auto",
+      "query": "Cannot choose a new password because the restore link is out of date",
+      "label": "expiry",
+      "hits": [
+        "111",
+        "77",
+        "1",
+        "93",
+        "98"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Cannot choose a new password because the restore link is out of date",
+      "label": "expiry",
+      "hits": [
+        "77",
+        "1",
+        "98",
+        "93",
+        "111"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Cannot choose a new password because the restore link is out of date",
+      "label": "expiry",
+      "hits": [
+        "111",
+        "77",
+        "1",
+        "93",
+        "98"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Password change token invalid on first click",
+      "label": "expiry",
+      "hits": [
+        "93",
+        "98",
+        "77",
+        "111",
+        "1"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Password change token invalid on first click",
+      "label": "expiry",
+      "hits": [
+        "93",
+        "77",
+        "1",
+        "98",
+        "117"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Password change token invalid on first click",
+      "label": "expiry",
+      "hits": [
+        "93",
+        "98",
+        "77",
+        "111",
+        "1"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Recovery URL arrived already expired",
+      "label": "expiry",
+      "hits": [
+        "77",
+        "1",
+        "111",
+        "93",
+        "98"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Recovery URL arrived already expired",
+      "label": "expiry",
+      "hits": [
+        "77",
+        "1",
+        "111",
+        "98",
+        "93"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Recovery URL arrived already expired",
+      "label": "expiry",
+      "hits": [
+        "77",
+        "1",
+        "111",
+        "93",
+        "98"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "A new hire got a team invitation that is no longer valid",
+      "label": "invite",
+      "hits": [
+        "91",
+        "23",
+        "24",
+        "37",
+        "117"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "A new hire got a team invitation that is no longer valid",
+      "label": "invite",
+      "hits": [
+        "45",
+        "23",
+        "69",
+        "24",
+        "32"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "MiniLM",
+      "query": "A new hire got a team invitation that is no longer valid",
+      "label": "invite",
+      "hits": [
+        "91",
+        "23",
+        "24",
+        "37",
+        "117"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Accept invite says this link is too old",
+      "label": "invite",
+      "hits": [
+        "23",
+        "91",
+        "37",
+        "24",
+        "117"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Accept invite says this link is too old",
+      "label": "invite",
+      "hits": [
+        "23",
+        "24",
+        "37",
+        "117",
+        "91"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Accept invite says this link is too old",
+      "label": "invite",
+      "hits": [
+        "23",
+        "91",
+        "37",
+        "24",
+        "117"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "New member cannot join the workspace because the invitation timed out",
+      "label": "invite",
+      "hits": [
+        "23",
+        "24",
+        "91",
+        "37",
+        "117"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "New member cannot join the workspace because the invitation timed out",
+      "label": "invite",
+      "hits": [
+        "23",
+        "24",
+        "56",
+        "33",
+        "91"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "New member cannot join the workspace because the invitation timed out",
+      "label": "invite",
+      "hits": [
+        "23",
+        "24",
+        "91",
+        "37",
+        "117"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Invitation URL for our company has expired",
+      "label": "invite",
+      "hits": [
+        "23",
+        "91",
+        "24",
+        "117",
+        "37"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Invitation URL for our company has expired",
+      "label": "invite",
+      "hits": [
+        "23",
+        "24",
+        "91",
+        "77",
+        "1"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Invitation URL for our company has expired",
+      "label": "invite",
+      "hits": [
+        "23",
+        "91",
+        "24",
+        "117",
+        "37"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Join team token invalid on first attempt",
+      "label": "invite",
+      "hits": [
+        "91",
+        "37",
+        "23",
+        "24",
+        "117"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Join team token invalid on first attempt",
+      "label": "invite",
+      "hits": [
+        "117",
+        "43",
+        "93",
+        "23",
+        "24"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Join team token invalid on first attempt",
+      "label": "invite",
+      "hits": [
+        "91",
+        "37",
+        "23",
+        "24",
+        "117"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "My second factor code shows up too late",
+      "label": "otp",
+      "hits": [
+        "66",
+        "56"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "My second factor code shows up too late",
+      "label": "otp",
+      "hits": [
+        "82",
+        "25",
+        "90",
+        "67",
+        "73"
+      ],
+      "recall_at_5": 0.0,
+      "precision_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "method": "MiniLM",
+      "query": "My second factor code shows up too late",
+      "label": "otp",
+      "hits": [
+        "66",
+        "56",
+        "30",
+        "20",
+        "49"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "By the time my SMS arrives I have to request another OTP",
+      "label": "otp",
+      "hits": [
+        "79",
+        "49",
+        "33",
+        "56",
+        "66"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "By the time my SMS arrives I have to request another OTP",
+      "label": "otp",
+      "hits": [
+        "56",
+        "33",
+        "66",
+        "49",
+        "79"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "By the time my SMS arrives I have to request another OTP",
+      "label": "otp",
+      "hits": [
+        "79",
+        "49",
+        "33",
+        "56",
+        "66"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "The verification number comes through after the sign in window closes",
+      "label": "otp",
+      "hits": [
+        "66",
+        "56",
+        "83",
+        "93",
+        "34"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "The verification number comes through after the sign in window closes",
+      "label": "otp",
+      "hits": [
+        "56",
+        "65",
+        "53",
+        "66",
+        "49"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "The verification number comes through after the sign in window closes",
+      "label": "otp",
+      "hits": [
+        "66",
+        "56",
+        "83",
+        "93",
+        "34"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Waiting ten minutes for the two step code",
+      "label": "otp",
+      "hits": [
+        "56",
+        "66",
+        "13",
+        "74",
+        "95"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Waiting ten minutes for the two step code",
+      "label": "otp",
+      "hits": [
+        "88",
+        "15",
+        "56",
+        "35",
+        "33"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 0.3333333333333333
+    },
+    {
+      "method": "MiniLM",
+      "query": "Waiting ten minutes for the two step code",
+      "label": "otp",
+      "hits": [
+        "56",
+        "66",
+        "13",
+        "74",
+        "95"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Login passcode expires before delivery",
+      "label": "otp",
+      "hits": [
+        "77",
+        "1",
+        "93",
+        "56",
+        "111"
+      ],
+      "recall_at_5": 0.2,
+      "precision_at_5": 0.2,
+      "mrr_at_5": 0.25
+    },
+    {
+      "method": "Original keyword",
+      "query": "Login passcode expires before delivery",
+      "label": "otp",
+      "hits": [
+        "64",
+        "56",
+        "5",
+        "33",
+        "53"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "MiniLM",
+      "query": "Login passcode expires before delivery",
+      "label": "otp",
+      "hits": [
+        "77",
+        "1",
+        "93",
+        "56",
+        "111"
+      ],
+      "recall_at_5": 0.2,
+      "precision_at_5": 0.2,
+      "mrr_at_5": 0.25
+    },
+    {
+      "method": "Auto",
+      "query": "Dashboard shared by my manager returns forbidden",
+      "label": "rights",
+      "hits": [
+        "105",
+        "9",
+        "31",
+        "26",
+        "120"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Dashboard shared by my manager returns forbidden",
+      "label": "rights",
+      "hits": [
+        "105",
+        "9",
+        "120",
+        "26",
+        "31"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Dashboard shared by my manager returns forbidden",
+      "label": "rights",
+      "hits": [
+        "105",
+        "9",
+        "31",
+        "26",
+        "120"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "I can open the homepage but access to the team dashboard is denied",
+      "label": "rights",
+      "hits": [
+        "9",
+        "105",
+        "31",
+        "26",
+        "120"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "I can open the homepage but access to the team dashboard is denied",
+      "label": "rights",
+      "hits": [
+        "105",
+        "9",
+        "31",
+        "26",
+        "112"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "I can open the homepage but access to the team dashboard is denied",
+      "label": "rights",
+      "hits": [
+        "9",
+        "105",
+        "31",
+        "26",
+        "120"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Shared reporting screen says error 403",
+      "label": "rights",
+      "hits": [
+        "105",
+        "120",
+        "26",
+        "9",
+        "31"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Shared reporting screen says error 403",
+      "label": "rights",
+      "hits": [
+        "105",
+        "9",
+        "120",
+        "26",
+        "31"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Shared reporting screen says error 403",
+      "label": "rights",
+      "hits": [
+        "26",
+        "120",
+        "105",
+        "9",
+        "31"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Analytics page says insufficient privileges",
+      "label": "rights",
+      "hits": [
+        "105",
+        "31",
+        "9",
+        "120",
+        "26"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Analytics page says insufficient privileges",
+      "label": "rights",
+      "hits": [
+        "115",
+        "81",
+        "8",
+        "11",
+        "100"
+      ],
+      "recall_at_5": 0.0,
+      "precision_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Analytics page says insufficient privileges",
+      "label": "rights",
+      "hits": [
+        "105",
+        "31",
+        "9",
+        "120",
+        "26"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Coworkers can see the dashboard but I get forbidden",
+      "label": "rights",
+      "hits": [
+        "105",
+        "9",
+        "31",
+        "26",
+        "120"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Coworkers can see the dashboard but I get forbidden",
+      "label": "rights",
+      "hits": [
+        "105",
+        "44",
+        "115",
+        "9",
+        "81"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Coworkers can see the dashboard but I get forbidden",
+      "label": "rights",
+      "hits": [
+        "105",
+        "9",
+        "31",
+        "26",
+        "120"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Our new sales are missing from the dashboard totals",
+      "label": "stale",
+      "hits": [
+        "99",
+        "112",
+        "55",
+        "119",
+        "81"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Our new sales are missing from the dashboard totals",
+      "label": "stale",
+      "hits": [
+        "104",
+        "81",
+        "103",
+        "99",
+        "119"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "MiniLM",
+      "query": "Our new sales are missing from the dashboard totals",
+      "label": "stale",
+      "hits": [
+        "99",
+        "112",
+        "55",
+        "119",
+        "81"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Dashboard counters have not changed since the night before",
+      "label": "stale",
+      "hits": [
+        "55",
+        "112",
+        "119",
+        "81",
+        "99"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Dashboard counters have not changed since the night before",
+      "label": "stale",
+      "hits": [
+        "105",
+        "44",
+        "115",
+        "9",
+        "81"
+      ],
+      "recall_at_5": 0.2,
+      "precision_at_5": 0.2,
+      "mrr_at_5": 0.2
+    },
+    {
+      "method": "MiniLM",
+      "query": "Dashboard counters have not changed since the night before",
+      "label": "stale",
+      "hits": [
+        "55",
+        "112",
+        "119",
+        "81",
+        "99"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Analytics still displays old values after refresh",
+      "label": "stale",
+      "hits": [
+        "81",
+        "119",
+        "55",
+        "112",
+        "99"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Analytics still displays old values after refresh",
+      "label": "stale",
+      "hits": [
+        "55",
+        "81",
+        "119",
+        "85",
+        "95"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Analytics still displays old values after refresh",
+      "label": "stale",
+      "hits": [
+        "81",
+        "119",
+        "55",
+        "112",
+        "99"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Overview reports yesterday even though data has been added today",
+      "label": "stale",
+      "hits": [
+        "112",
+        "81",
+        "119",
+        "55",
+        "99"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Overview reports yesterday even though data has been added today",
+      "label": "stale",
+      "hits": [
+        "23",
+        "30",
+        "44",
+        "115",
+        "81"
+      ],
+      "recall_at_5": 0.2,
+      "precision_at_5": 0.2,
+      "mrr_at_5": 0.2
+    },
+    {
+      "method": "MiniLM",
+      "query": "Overview reports yesterday even though data has been added today",
+      "label": "stale",
+      "hits": [
+        "112",
+        "81",
+        "119",
+        "55",
+        "99"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "The dashboard figures are a day behind",
+      "label": "stale",
+      "hits": [
+        "99",
+        "44",
+        "94",
+        "18",
+        "55"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "The dashboard figures are a day behind",
+      "label": "stale",
+      "hits": [
+        "105",
+        "44",
+        "115",
+        "9",
+        "81"
+      ],
+      "recall_at_5": 0.2,
+      "precision_at_5": 0.2,
+      "mrr_at_5": 0.2
+    },
+    {
+      "method": "MiniLM",
+      "query": "The dashboard figures are a day behind",
+      "label": "stale",
+      "hits": [
+        "99",
+        "44",
+        "94",
+        "18",
+        "55"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Charts do load but it takes 90 seconds",
+      "label": "slow",
+      "hits": [
+        "44",
+        "18",
+        "94",
+        "60",
+        "57"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Charts do load but it takes 90 seconds",
+      "label": "slow",
+      "hits": [
+        "44",
+        "18",
+        "57",
+        "60",
+        "94"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Charts do load but it takes 90 seconds",
+      "label": "slow",
+      "hits": [
+        "44",
+        "18",
+        "94",
+        "60",
+        "57"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Opening the dashboard is painfully slow",
+      "label": "slow",
+      "hits": [
+        "18",
+        "44",
+        "94",
+        "60",
+        "105"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Opening the dashboard is painfully slow",
+      "label": "slow",
+      "hits": [
+        "105",
+        "9",
+        "120",
+        "26",
+        "31"
+      ],
+      "recall_at_5": 0.0,
+      "precision_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Opening the dashboard is painfully slow",
+      "label": "slow",
+      "hits": [
+        "18",
+        "44",
+        "94",
+        "60",
+        "105"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Overview spinner runs for a minute then the graphs appear",
+      "label": "slow",
+      "hits": [
+        "60",
+        "44",
+        "94",
+        "18",
+        "57"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Overview spinner runs for a minute then the graphs appear",
+      "label": "slow",
+      "hits": [
+        "44",
+        "18",
+        "57",
+        "60",
+        "94"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Overview spinner runs for a minute then the graphs appear",
+      "label": "slow",
+      "hits": [
+        "60",
+        "44",
+        "94",
+        "18",
+        "57"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Can we speed up the analytics screen",
+      "label": "slow",
+      "hits": [
+        "44",
+        "18",
+        "94",
+        "60",
+        "81"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Can we speed up the analytics screen",
+      "label": "slow",
+      "hits": [
+        "81",
+        "119",
+        "55"
+      ],
+      "recall_at_5": 0.0,
+      "precision_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Can we speed up the analytics screen",
+      "label": "slow",
+      "hits": [
+        "44",
+        "18",
+        "94",
+        "60",
+        "81"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Long wait before widgets are visible on the home dashboard",
+      "label": "slow",
+      "hits": [
+        "18",
+        "44",
+        "94",
+        "60",
+        "14"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Long wait before widgets are visible on the home dashboard",
+      "label": "slow",
+      "hits": [
+        "105",
+        "44",
+        "115",
+        "9",
+        "81"
+      ],
+      "recall_at_5": 0.2,
+      "precision_at_5": 0.2,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "MiniLM",
+      "query": "Long wait before widgets are visible on the home dashboard",
+      "label": "slow",
+      "hits": [
+        "18",
+        "44",
+        "94",
+        "60",
+        "14"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Dashboard turns pure white since version upgrade",
+      "label": "blank",
+      "hits": [
+        "115",
+        "8",
+        "100",
+        "42",
+        "11"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Dashboard turns pure white since version upgrade",
+      "label": "blank",
+      "hits": [
+        "115",
+        "8",
+        "100",
+        "105",
+        "44"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Dashboard turns pure white since version upgrade",
+      "label": "blank",
+      "hits": [
+        "115",
+        "8",
+        "100",
+        "42",
+        "11"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "I see nothing at all on the analytics overview page",
+      "label": "blank",
+      "hits": [
+        "81",
+        "115",
+        "55",
+        "42",
+        "100"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "Original keyword",
+      "query": "I see nothing at all on the analytics overview page",
+      "label": "blank",
+      "hits": [
+        "115",
+        "8",
+        "11",
+        "100",
+        "42"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "I see nothing at all on the analytics overview page",
+      "label": "blank",
+      "hits": [
+        "81",
+        "115",
+        "55",
+        "42",
+        "100"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "Auto",
+      "query": "After update the dashboard has no content",
+      "label": "blank",
+      "hits": [
+        "115",
+        "8",
+        "100",
+        "55",
+        "31"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "After update the dashboard has no content",
+      "label": "blank",
+      "hits": [
+        "115",
+        "8",
+        "31",
+        "100",
+        "94"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "After update the dashboard has no content",
+      "label": "blank",
+      "hits": [
+        "115",
+        "8",
+        "100",
+        "55",
+        "31"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Home screen is a blank canvas after reload",
+      "label": "blank",
+      "hits": [
+        "8",
+        "115",
+        "100",
+        "63",
+        "11"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Home screen is a blank canvas after reload",
+      "label": "blank",
+      "hits": [
+        "115",
+        "8",
+        "100",
+        "28",
+        "85"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Home screen is a blank canvas after reload",
+      "label": "blank",
+      "hits": [
+        "8",
+        "115",
+        "100",
+        "63",
+        "11"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "No graphs or menus render on the dashboard after patch",
+      "label": "blank",
+      "hits": [
+        "115",
+        "8",
+        "100",
+        "94",
+        "99"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "No graphs or menus render on the dashboard after patch",
+      "label": "blank",
+      "hits": [
+        "115",
+        "8",
+        "31",
+        "100",
+        "94"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "No graphs or menus render on the dashboard after patch",
+      "label": "blank",
+      "hits": [
+        "115",
+        "8",
+        "100",
+        "94",
+        "99"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "429 whenever I run a large batch",
+      "label": "rate",
+      "hits": [
+        "25",
+        "36",
+        "73",
+        "106",
+        "70"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "429 whenever I run a large batch",
+      "label": "rate",
+      "hits": [
+        "82",
+        "25",
+        "90",
+        "67",
+        "73"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "MiniLM",
+      "query": "429 whenever I run a large batch",
+      "label": "rate",
+      "hits": [
+        "73",
+        "70",
+        "25",
+        "36",
+        "106"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Too many requests when fetching a list in parallel",
+      "label": "rate",
+      "hits": [
+        "25",
+        "106",
+        "36",
+        "70",
+        "73"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Too many requests when fetching a list in parallel",
+      "label": "rate",
+      "hits": [
+        "25",
+        "73",
+        "36",
+        "70",
+        "106"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Too many requests when fetching a list in parallel",
+      "label": "rate",
+      "hits": [
+        "25",
+        "106",
+        "36",
+        "70",
+        "73"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "The API throttles our bulk operation",
+      "label": "rate",
+      "hits": [
+        "25",
+        "106",
+        "36",
+        "70",
+        "73"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "The API throttles our bulk operation",
+      "label": "rate",
+      "hits": [
+        "25",
+        "36",
+        "106",
+        "95",
+        "104"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "The API throttles our bulk operation",
+      "label": "rate",
+      "hits": [
+        "25",
+        "106",
+        "36",
+        "70",
+        "73"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "HTTP rate limit exceeded on imports",
+      "label": "rate",
+      "hits": [
+        "25",
+        "36",
+        "106",
+        "73",
+        "70"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "HTTP rate limit exceeded on imports",
+      "label": "rate",
+      "hits": [
+        "25",
+        "36",
+        "106",
+        "105",
+        "82"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "HTTP rate limit exceeded on imports",
+      "label": "rate",
+      "hits": [
+        "25",
+        "36",
+        "106",
+        "73",
+        "70"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Response code 429 during repeated API calls",
+      "label": "rate",
+      "hits": [
+        "25",
+        "36",
+        "106",
+        "73",
+        "70"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Response code 429 during repeated API calls",
+      "label": "rate",
+      "hits": [
+        "25",
+        "61",
+        "73",
+        "36",
+        "106"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Response code 429 during repeated API calls",
+      "label": "rate",
+      "hits": [
+        "73",
+        "70",
+        "25",
+        "106",
+        "36"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Gateway times out in production after half a minute",
+      "label": "timeout",
+      "hits": [
+        "95",
+        "118",
+        "74",
+        "13",
+        "61"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Gateway times out in production after half a minute",
+      "label": "timeout",
+      "hits": [
+        "95",
+        "118",
+        "33",
+        "74",
+        "7"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Gateway times out in production after half a minute",
+      "label": "timeout",
+      "hits": [
+        "95",
+        "118",
+        "74",
+        "13",
+        "61"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Production API waits thirty seconds then fails",
+      "label": "timeout",
+      "hits": [
+        "95",
+        "74",
+        "118",
+        "61",
+        "13"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Production API waits thirty seconds then fails",
+      "label": "timeout",
+      "hits": [
+        "95",
+        "61",
+        "118",
+        "74",
+        "13"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Production API waits thirty seconds then fails",
+      "label": "timeout",
+      "hits": [
+        "95",
+        "74",
+        "118",
+        "61",
+        "13"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Receiving 504 for live requests but staging works",
+      "label": "timeout",
+      "hits": [
+        "95",
+        "74",
+        "118",
+        "61",
+        "13"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Receiving 504 for live requests but staging works",
+      "label": "timeout",
+      "hits": [
+        "95",
+        "25",
+        "61",
+        "73",
+        "118"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Receiving 504 for live requests but staging works",
+      "label": "timeout",
+      "hits": [
+        "73",
+        "61",
+        "74",
+        "70",
+        "13"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "Auto",
+      "query": "Our client gets gateway timeout on every call",
+      "label": "timeout",
+      "hits": [
+        "118",
+        "95",
+        "74",
+        "79",
+        "36"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Our client gets gateway timeout on every call",
+      "label": "timeout",
+      "hits": [
+        "95",
+        "118",
+        "74"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Our client gets gateway timeout on every call",
+      "label": "timeout",
+      "hits": [
+        "118",
+        "95",
+        "74",
+        "79",
+        "36"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "The endpoint stops responding after 30 seconds and returns 504",
+      "label": "timeout",
+      "hits": [
+        "95",
+        "118",
+        "74",
+        "61",
+        "13"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "The endpoint stops responding after 30 seconds and returns 504",
+      "label": "timeout",
+      "hits": [
+        "95",
+        "61",
+        "118",
+        "74",
+        "13"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "The endpoint stops responding after 30 seconds and returns 504",
+      "label": "timeout",
+      "hits": [
+        "95",
+        "118",
+        "61",
+        "74",
+        "13"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Orders path disappeared in version two of the API",
+      "label": "missing",
+      "hits": [
+        "104",
+        "27",
+        "103",
+        "29",
+        "62"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Orders path disappeared in version two of the API",
+      "label": "missing",
+      "hits": [
+        "104",
+        "103",
+        "27",
+        "29",
+        "62"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Orders path disappeared in version two of the API",
+      "label": "missing",
+      "hits": [
+        "104",
+        "27",
+        "103",
+        "29",
+        "62"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Not found when requesting our orders endpoint",
+      "label": "missing",
+      "hits": [
+        "62",
+        "29",
+        "104",
+        "27",
+        "103"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Not found when requesting our orders endpoint",
+      "label": "missing",
+      "hits": [
+        "104",
+        "29",
+        "103",
+        "62",
+        "27"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Not found when requesting our orders endpoint",
+      "label": "missing",
+      "hits": [
+        "62",
+        "29",
+        "104",
+        "27",
+        "103"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "New API path for orders returns a 404",
+      "label": "missing",
+      "hits": [
+        "104",
+        "103",
+        "27",
+        "29",
+        "62"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "New API path for orders returns a 404",
+      "label": "missing",
+      "hits": [
+        "104",
+        "103",
+        "27",
+        "29",
+        "62"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "New API path for orders returns a 404",
+      "label": "missing",
+      "hits": [
+        "104",
+        "103",
+        "27",
+        "29",
+        "62"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "The orders URL used to work before the API upgrade",
+      "label": "missing",
+      "hits": [
+        "27",
+        "104",
+        "103",
+        "29",
+        "62"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "The orders URL used to work before the API upgrade",
+      "label": "missing",
+      "hits": [
+        "104",
+        "103",
+        "27",
+        "95",
+        "25"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "The orders URL used to work before the API upgrade",
+      "label": "missing",
+      "hits": [
+        "27",
+        "104",
+        "103",
+        "29",
+        "62"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Cannot find the v2 orders resource",
+      "label": "missing",
+      "hits": [
+        "29",
+        "104",
+        "62",
+        "103",
+        "27"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Cannot find the v2 orders resource",
+      "label": "missing",
+      "hits": [
+        "104",
+        "29",
+        "103",
+        "62",
+        "27"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Cannot find the v2 orders resource",
+      "label": "missing",
+      "hits": [
+        "29",
+        "104",
+        "62",
+        "103",
+        "27"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Two webhook deliveries have the same ID",
+      "label": "webdup",
+      "hits": [
+        "6",
+        "40",
+        "59",
+        "21",
+        "114"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Two webhook deliveries have the same ID",
+      "label": "webdup",
+      "hits": [
+        "59",
+        "40",
+        "114",
+        "6",
+        "21"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Two webhook deliveries have the same ID",
+      "label": "webdup",
+      "hits": [
+        "6",
+        "40",
+        "59",
+        "21",
+        "114"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Our receiver sees every event two times",
+      "label": "webdup",
+      "hits": [
+        "21",
+        "40",
+        "59",
+        "6",
+        "114"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Our receiver sees every event two times",
+      "label": "webdup",
+      "hits": [
+        "59",
+        "85",
+        "88",
+        "7",
+        "14"
+      ],
+      "recall_at_5": 0.2,
+      "precision_at_5": 0.2,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Our receiver sees every event two times",
+      "label": "webdup",
+      "hits": [
+        "21",
+        "40",
+        "59",
+        "6",
+        "114"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Repeated callbacks cause duplicate work",
+      "label": "webdup",
+      "hits": [
+        "114",
+        "59",
+        "40",
+        "21",
+        "6"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Repeated callbacks cause duplicate work",
+      "label": "webdup",
+      "hits": [
+        "59",
+        "88",
+        "15",
+        "114",
+        "6"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Repeated callbacks cause duplicate work",
+      "label": "webdup",
+      "hits": [
+        "114",
+        "59",
+        "40",
+        "21",
+        "6"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Why does the webhook post an identical event twice",
+      "label": "webdup",
+      "hits": [
+        "59",
+        "40",
+        "6",
+        "21",
+        "114"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Why does the webhook post an identical event twice",
+      "label": "webdup",
+      "hits": [
+        "59",
+        "40",
+        "114",
+        "6",
+        "21"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Why does the webhook post an identical event twice",
+      "label": "webdup",
+      "hits": [
+        "59",
+        "40",
+        "6",
+        "21",
+        "114"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "We receive the same notification ID more than once on our callback",
+      "label": "webdup",
+      "hits": [
+        "21",
+        "6",
+        "40",
+        "59",
+        "114"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "We receive the same notification ID more than once on our callback",
+      "label": "webdup",
+      "hits": [
+        "59",
+        "40",
+        "114",
+        "6",
+        "21"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "We receive the same notification ID more than once on our callback",
+      "label": "webdup",
+      "hits": [
+        "21",
+        "6",
+        "40",
+        "59",
+        "114"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Webhook delivered several hours late",
+      "label": "weblate",
+      "hits": [
+        "14",
+        "92",
+        "85",
+        "40",
+        "6"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Webhook delivered several hours late",
+      "label": "weblate",
+      "hits": [
+        "30",
+        "85",
+        "10",
+        "14",
+        "20"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "MiniLM",
+      "query": "Webhook delivered several hours late",
+      "label": "weblate",
+      "hits": [
+        "14",
+        "92",
+        "85",
+        "40",
+        "6"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "The callback queue seems to be falling behind",
+      "label": "weblate",
+      "hits": [
+        "7",
+        "2",
+        "14",
+        "92",
+        "40"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "The callback queue seems to be falling behind",
+      "label": "weblate",
+      "hits": [
+        "59",
+        "85",
+        "7",
+        "14",
+        "40"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "MiniLM",
+      "query": "The callback queue seems to be falling behind",
+      "label": "weblate",
+      "hits": [
+        "7",
+        "2",
+        "14",
+        "92",
+        "40"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Notifications from the webhook arrive well after the action",
+      "label": "weblate",
+      "hits": [
+        "14",
+        "92",
+        "85",
+        "40",
+        "6"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Notifications from the webhook arrive well after the action",
+      "label": "weblate",
+      "hits": [
+        "85",
+        "14",
+        "92",
+        "7",
+        "2"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Notifications from the webhook arrive well after the action",
+      "label": "weblate",
+      "hits": [
+        "14",
+        "92",
+        "85",
+        "40",
+        "6"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "It takes hours to receive a single event",
+      "label": "weblate",
+      "hits": [
+        "2",
+        "21",
+        "85",
+        "13",
+        "59"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "It takes hours to receive a single event",
+      "label": "weblate",
+      "hits": [
+        "85",
+        "7",
+        "14",
+        "92",
+        "2"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "It takes hours to receive a single event",
+      "label": "weblate",
+      "hits": [
+        "2",
+        "21",
+        "85",
+        "13",
+        "59"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Callback delivery delay keeps growing",
+      "label": "weblate",
+      "hits": [
+        "2",
+        "74",
+        "7",
+        "95",
+        "118"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Callback delivery delay keeps growing",
+      "label": "weblate",
+      "hits": [
+        "59",
+        "85",
+        "7",
+        "14",
+        "40"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "MiniLM",
+      "query": "Callback delivery delay keeps growing",
+      "label": "weblate",
+      "hits": [
+        "2",
+        "74",
+        "7",
+        "95",
+        "118"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "The downloaded CSV lacks the priority column",
+      "label": "csv",
+      "hits": [
+        "86",
+        "54",
+        "89",
+        "84",
+        "4"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "The downloaded CSV lacks the priority column",
+      "label": "csv",
+      "hits": [
+        "86",
+        "89",
+        "54",
+        "46",
+        "16"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "The downloaded CSV lacks the priority column",
+      "label": "csv",
+      "hits": [
+        "86",
+        "54",
+        "89",
+        "84",
+        "4"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Assignee fields have disappeared from our spreadsheet export",
+      "label": "csv",
+      "hits": [
+        "54",
+        "89",
+        "86",
+        "107",
+        "72"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Assignee fields have disappeared from our spreadsheet export",
+      "label": "csv",
+      "hits": [
+        "86",
+        "72",
+        "89",
+        "107",
+        "54"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Assignee fields have disappeared from our spreadsheet export",
+      "label": "csv",
+      "hits": [
+        "54",
+        "89",
+        "86",
+        "107",
+        "72"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Exported ticket list does not include the owner",
+      "label": "csv",
+      "hits": [
+        "107",
+        "72",
+        "54",
+        "86",
+        "89"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Exported ticket list does not include the owner",
+      "label": "csv",
+      "hits": [
+        "54",
+        "3",
+        "86",
+        "16",
+        "72"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Exported ticket list does not include the owner",
+      "label": "csv",
+      "hits": [
+        "107",
+        "72",
+        "54",
+        "86",
+        "89"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Some columns missing when I save as CSV",
+      "label": "csv",
+      "hits": [
+        "86",
+        "89",
+        "54",
+        "97",
+        "16"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Some columns missing when I save as CSV",
+      "label": "csv",
+      "hits": [
+        "86",
+        "89",
+        "54",
+        "46",
+        "39"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Some columns missing when I save as CSV",
+      "label": "csv",
+      "hits": [
+        "86",
+        "89",
+        "54",
+        "97",
+        "16"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "The export leaves out two fields that are visible onscreen",
+      "label": "csv",
+      "hits": [
+        "107",
+        "72",
+        "89",
+        "86",
+        "54"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "The export leaves out two fields that are visible onscreen",
+      "label": "csv",
+      "hits": [
+        "86",
+        "72",
+        "89",
+        "107",
+        "54"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "The export leaves out two fields that are visible onscreen",
+      "label": "csv",
+      "hits": [
+        "107",
+        "72",
+        "89",
+        "86",
+        "54"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Names with accents look broken in the CSV file",
+      "label": "encoding",
+      "hits": [
+        "16",
+        "3",
+        "97",
+        "19",
+        "78"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Names with accents look broken in the CSV file",
+      "label": "encoding",
+      "hits": [
+        "16",
+        "97",
+        "3",
+        "46",
+        "86"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Names with accents look broken in the CSV file",
+      "label": "encoding",
+      "hits": [
+        "16",
+        "3",
+        "97",
+        "19",
+        "78"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Exported text replaces special characters with question marks",
+      "label": "encoding",
+      "hits": [
+        "16",
+        "3",
+        "97",
+        "19",
+        "78"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Exported text replaces special characters with question marks",
+      "label": "encoding",
+      "hits": [
+        "16",
+        "19",
+        "97",
+        "78",
+        "3"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Exported text replaces special characters with question marks",
+      "label": "encoding",
+      "hits": [
+        "16",
+        "3",
+        "97",
+        "19",
+        "78"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Mangled letters in the downloaded spreadsheet",
+      "label": "encoding",
+      "hits": [
+        "97",
+        "16",
+        "3",
+        "19",
+        "78"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Mangled letters in the downloaded spreadsheet",
+      "label": "encoding",
+      "hits": [],
+      "recall_at_5": 0.0,
+      "precision_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Mangled letters in the downloaded spreadsheet",
+      "label": "encoding",
+      "hits": [
+        "97",
+        "16",
+        "3",
+        "19",
+        "78"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "International characters unreadable after CSV export",
+      "label": "encoding",
+      "hits": [
+        "16",
+        "3",
+        "97",
+        "19",
+        "78"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "International characters unreadable after CSV export",
+      "label": "encoding",
+      "hits": [
+        "54",
+        "86",
+        "89",
+        "4",
+        "28"
+      ],
+      "recall_at_5": 0.0,
+      "precision_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "method": "MiniLM",
+      "query": "International characters unreadable after CSV export",
+      "label": "encoding",
+      "hits": [
+        "16",
+        "3",
+        "97",
+        "19",
+        "78"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "French names have strange symbols in saved files",
+      "label": "encoding",
+      "hits": [
+        "78",
+        "19",
+        "3",
+        "16",
+        "97"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "French names have strange symbols in saved files",
+      "label": "encoding",
+      "hits": [
+        "16",
+        "19",
+        "97",
+        "78",
+        "3"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "French names have strange symbols in saved files",
+      "label": "encoding",
+      "hits": [
+        "78",
+        "19",
+        "3",
+        "16",
+        "97"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Downloaded PDF is empty despite report preview working",
+      "label": "pdf",
+      "hits": [
+        "28",
+        "41",
+        "101",
+        "17",
+        "51"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Downloaded PDF is empty despite report preview working",
+      "label": "pdf",
+      "hits": [
+        "41",
+        "101",
+        "28",
+        "42",
+        "112"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Downloaded PDF is empty despite report preview working",
+      "label": "pdf",
+      "hits": [
+        "28",
+        "41",
+        "101",
+        "17",
+        "51"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "All pages in the saved report are white",
+      "label": "pdf",
+      "hits": [
+        "42",
+        "17",
+        "28",
+        "11",
+        "51"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "Original keyword",
+      "query": "All pages in the saved report are white",
+      "label": "pdf",
+      "hits": [
+        "41",
+        "51",
+        "17",
+        "101",
+        "28"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "All pages in the saved report are white",
+      "label": "pdf",
+      "hits": [
+        "42",
+        "17",
+        "28",
+        "11",
+        "51"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "Auto",
+      "query": "Export to PDF yields blank sheets",
+      "label": "pdf",
+      "hits": [
+        "41",
+        "101",
+        "28",
+        "17",
+        "51"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Export to PDF yields blank sheets",
+      "label": "pdf",
+      "hits": [
+        "41",
+        "101",
+        "28",
+        "86",
+        "115"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Export to PDF yields blank sheets",
+      "label": "pdf",
+      "hits": [
+        "41",
+        "101",
+        "28",
+        "17",
+        "51"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "The PDF opens but contains no text",
+      "label": "pdf",
+      "hits": [
+        "41",
+        "101",
+        "28",
+        "17",
+        "51"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "The PDF opens but contains no text",
+      "label": "pdf",
+      "hits": [
+        "41",
+        "101",
+        "28",
+        "51",
+        "17"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "The PDF opens but contains no text",
+      "label": "pdf",
+      "hits": [
+        "41",
+        "101",
+        "28",
+        "17",
+        "51"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "My analytics download is four empty pages",
+      "label": "pdf",
+      "hits": [
+        "17",
+        "41",
+        "28",
+        "101",
+        "51"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "My analytics download is four empty pages",
+      "label": "pdf",
+      "hits": [
+        "41",
+        "101",
+        "28",
+        "51",
+        "17"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "My analytics download is four empty pages",
+      "label": "pdf",
+      "hits": [
+        "17",
+        "41",
+        "28",
+        "101",
+        "51"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Timestamps in reports are five hours behind",
+      "label": "time",
+      "hits": [
+        "30",
+        "76",
+        "109",
+        "20",
+        "10"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Timestamps in reports are five hours behind",
+      "label": "time",
+      "hits": [
+        "30",
+        "10",
+        "20",
+        "76",
+        "109"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Timestamps in reports are five hours behind",
+      "label": "time",
+      "hits": [
+        "30",
+        "76",
+        "109",
+        "20",
+        "10"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Dashboard uses UTC instead of my local time zone",
+      "label": "time",
+      "hits": [
+        "20",
+        "30",
+        "109",
+        "76",
+        "18"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Dashboard uses UTC instead of my local time zone",
+      "label": "time",
+      "hits": [
+        "105",
+        "44",
+        "115",
+        "9",
+        "81"
+      ],
+      "recall_at_5": 0.0,
+      "precision_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Dashboard uses UTC instead of my local time zone",
+      "label": "time",
+      "hits": [
+        "20",
+        "30",
+        "109",
+        "76",
+        "18"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Report date changes overnight because the hour is wrong",
+      "label": "time",
+      "hits": [
+        "30",
+        "20",
+        "109",
+        "76",
+        "10"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Report date changes overnight because the hour is wrong",
+      "label": "time",
+      "hits": [
+        "43",
+        "46",
+        "41",
+        "102",
+        "51"
+      ],
+      "recall_at_5": 0.0,
+      "precision_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Report date changes overnight because the hour is wrong",
+      "label": "time",
+      "hits": [
+        "30",
+        "20",
+        "109",
+        "76",
+        "10"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Exported times differ from my clock by several hours",
+      "label": "time",
+      "hits": [
+        "30",
+        "76",
+        "20",
+        "109",
+        "10"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Exported times differ from my clock by several hours",
+      "label": "time",
+      "hits": [
+        "30",
+        "10",
+        "20",
+        "76",
+        "109"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Exported times differ from my clock by several hours",
+      "label": "time",
+      "hits": [
+        "30",
+        "76",
+        "20",
+        "109",
+        "10"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "The timezone in the activity report is incorrect",
+      "label": "time",
+      "hits": [
+        "30",
+        "20",
+        "109",
+        "76",
+        "10"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "The timezone in the activity report is incorrect",
+      "label": "time",
+      "hits": [
+        "30",
+        "20",
+        "109",
+        "41",
+        "51"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "The timezone in the activity report is incorrect",
+      "label": "time",
+      "hits": [
+        "30",
+        "20",
+        "109",
+        "76",
+        "10"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "My meetings have stopped syncing",
+      "label": "calendar",
+      "hits": [
+        "69",
+        "32",
+        "58",
+        "45",
+        "24"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "My meetings have stopped syncing",
+      "label": "calendar",
+      "hits": [
+        "69",
+        "32",
+        "58"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "My meetings have stopped syncing",
+      "label": "calendar",
+      "hits": [
+        "69",
+        "32",
+        "58",
+        "45",
+        "24"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "The connected calendar is missing appointments created today",
+      "label": "calendar",
+      "hits": [
+        "45",
+        "69",
+        "58",
+        "32",
+        "108"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "The connected calendar is missing appointments created today",
+      "label": "calendar",
+      "hits": [
+        "69",
+        "32",
+        "108",
+        "45",
+        "58"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "The connected calendar is missing appointments created today",
+      "label": "calendar",
+      "hits": [
+        "45",
+        "69",
+        "58",
+        "32",
+        "108"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Calendar integration stopped pulling new events",
+      "label": "calendar",
+      "hits": [
+        "69",
+        "32",
+        "58",
+        "45",
+        "108"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Calendar integration stopped pulling new events",
+      "label": "calendar",
+      "hits": [
+        "69",
+        "32",
+        "58",
+        "108",
+        "45"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Calendar integration stopped pulling new events",
+      "label": "calendar",
+      "hits": [
+        "69",
+        "32",
+        "58",
+        "45",
+        "108"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Booked a meeting but it never showed on the calendar",
+      "label": "calendar",
+      "hits": [
+        "45",
+        "108",
+        "69",
+        "58",
+        "32"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Booked a meeting but it never showed on the calendar",
+      "label": "calendar",
+      "hits": [
+        "69",
+        "39",
+        "50",
+        "32",
+        "108"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Booked a meeting but it never showed on the calendar",
+      "label": "calendar",
+      "hits": [
+        "45",
+        "108",
+        "69",
+        "58",
+        "32"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Schedule updates no longer appear on my linked calendar",
+      "label": "calendar",
+      "hits": [
+        "58",
+        "69",
+        "32",
+        "45",
+        "108"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Schedule updates no longer appear on my linked calendar",
+      "label": "calendar",
+      "hits": [
+        "69",
+        "32",
+        "108",
+        "45",
+        "58"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Schedule updates no longer appear on my linked calendar",
+      "label": "calendar",
+      "hits": [
+        "58",
+        "69",
+        "32",
+        "45",
+        "108"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Two bills were created for the same month",
+      "label": "duplicate",
+      "hits": [
+        "47",
+        "88",
+        "35",
+        "15",
+        "110"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Two bills were created for the same month",
+      "label": "duplicate",
+      "hits": [
+        "59",
+        "88",
+        "15",
+        "40",
+        "114"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "MiniLM",
+      "query": "Two bills were created for the same month",
+      "label": "duplicate",
+      "hits": [
+        "47",
+        "88",
+        "35",
+        "15",
+        "110"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "I received another invoice for the same subscription period",
+      "label": "duplicate",
+      "hits": [
+        "47",
+        "88",
+        "110",
+        "15",
+        "35"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "I received another invoice for the same subscription period",
+      "label": "duplicate",
+      "hits": [
+        "59",
+        "88",
+        "15",
+        "40",
+        "114"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "MiniLM",
+      "query": "I received another invoice for the same subscription period",
+      "label": "duplicate",
+      "hits": [
+        "47",
+        "88",
+        "110",
+        "15",
+        "35"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Billing shows identical invoices twice",
+      "label": "duplicate",
+      "hits": [
+        "88",
+        "15",
+        "110",
+        "47",
+        "35"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Billing shows identical invoices twice",
+      "label": "duplicate",
+      "hits": [
+        "88",
+        "15",
+        "35",
+        "110",
+        "47"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Billing shows identical invoices twice",
+      "label": "duplicate",
+      "hits": [
+        "88",
+        "15",
+        "110",
+        "47",
+        "35"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "There should be one invoice per cycle but I have two",
+      "label": "duplicate",
+      "hits": [
+        "47",
+        "110",
+        "35",
+        "88",
+        "15"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "There should be one invoice per cycle but I have two",
+      "label": "duplicate",
+      "hits": [
+        "88",
+        "15",
+        "35",
+        "110",
+        "47"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "There should be one invoice per cycle but I have two",
+      "label": "duplicate",
+      "hits": [
+        "47",
+        "110",
+        "35",
+        "88",
+        "15"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Duplicate subscription invoice in the billing tab",
+      "label": "duplicate",
+      "hits": [
+        "88",
+        "15",
+        "110",
+        "47",
+        "35"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Duplicate subscription invoice in the billing tab",
+      "label": "duplicate",
+      "hits": [
+        "88",
+        "15",
+        "110",
+        "35",
+        "47"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Duplicate subscription invoice in the billing tab",
+      "label": "duplicate",
+      "hits": [
+        "88",
+        "15",
+        "110",
+        "47",
+        "35"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Small files work but a big upload fails",
+      "label": "upload",
+      "hits": [
+        "82",
+        "67",
+        "80",
+        "48",
+        "90"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Small files work but a big upload fails",
+      "label": "upload",
+      "hits": [
+        "82",
+        "67",
+        "80"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Small files work but a big upload fails",
+      "label": "upload",
+      "hits": [
+        "82",
+        "67",
+        "80",
+        "48",
+        "90"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "HTTP 413 when I attach a video",
+      "label": "upload",
+      "hits": [
+        "82",
+        "90",
+        "80",
+        "48",
+        "67"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "HTTP 413 when I attach a video",
+      "label": "upload",
+      "hits": [
+        "105",
+        "82",
+        "104",
+        "9",
+        "25"
+      ],
+      "recall_at_5": 0.2,
+      "precision_at_5": 0.2,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "MiniLM",
+      "query": "HTTP 413 when I attach a video",
+      "label": "upload",
+      "hits": [
+        "82",
+        "80",
+        "48",
+        "90",
+        "67"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "The server says payload too large on file upload",
+      "label": "upload",
+      "hits": [
+        "82",
+        "67",
+        "80",
+        "48",
+        "90"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "The server says payload too large on file upload",
+      "label": "upload",
+      "hits": [
+        "82",
+        "67",
+        "80",
+        "90",
+        "48"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "The server says payload too large on file upload",
+      "label": "upload",
+      "hits": [
+        "82",
+        "67",
+        "80",
+        "48",
+        "90"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Attachments over ten megabytes are refused",
+      "label": "upload",
+      "hits": [
+        "80",
+        "82",
+        "67",
+        "48",
+        "90"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Attachments over ten megabytes are refused",
+      "label": "upload",
+      "hits": [
+        "44",
+        "82",
+        "18",
+        "57",
+        "90"
+      ],
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.4,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "MiniLM",
+      "query": "Attachments over ten megabytes are refused",
+      "label": "upload",
+      "hits": [
+        "80",
+        "82",
+        "67",
+        "48",
+        "90"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Document upload blocked because of size",
+      "label": "upload",
+      "hits": [
+        "67",
+        "82",
+        "80",
+        "48",
+        "90"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Document upload blocked because of size",
+      "label": "upload",
+      "hits": [
+        "82",
+        "67",
+        "80"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Document upload blocked because of size",
+      "label": "upload",
+      "hits": [
+        "67",
+        "82",
+        "80",
+        "48",
+        "90"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Import fails on the spreadsheet date field",
+      "label": "import",
+      "hits": [
+        "84",
+        "4",
+        "46",
+        "102",
+        "43"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Import fails on the spreadsheet date field",
+      "label": "import",
+      "hits": [
+        "46",
+        "102",
+        "84",
+        "4",
+        "43"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Import fails on the spreadsheet date field",
+      "label": "import",
+      "hits": [
+        "84",
+        "4",
+        "46",
+        "102",
+        "43"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "CSV reader complains about invalid date format on one line",
+      "label": "import",
+      "hits": [
+        "84",
+        "43",
+        "46",
+        "4",
+        "102"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "CSV reader complains about invalid date format on one line",
+      "label": "import",
+      "hits": [
+        "4",
+        "46",
+        "102",
+        "84",
+        "43"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "CSV reader complains about invalid date format on one line",
+      "label": "import",
+      "hits": [
+        "84",
+        "43",
+        "46",
+        "4",
+        "102"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Row 42 fails validation when loading new records",
+      "label": "import",
+      "hits": [
+        "46",
+        "102",
+        "4",
+        "43",
+        "84"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Row 42 fails validation when loading new records",
+      "label": "import",
+      "hits": [
+        "46",
+        "102",
+        "4",
+        "69",
+        "104"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Row 42 fails validation when loading new records",
+      "label": "import",
+      "hits": [
+        "46",
+        "102",
+        "4",
+        "43",
+        "84"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Cannot import dates from a CSV file",
+      "label": "import",
+      "hits": [
+        "84",
+        "46",
+        "4",
+        "102",
+        "43"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Cannot import dates from a CSV file",
+      "label": "import",
+      "hits": [
+        "46",
+        "16",
+        "102",
+        "84",
+        "4"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Cannot import dates from a CSV file",
+      "label": "import",
+      "hits": [
+        "84",
+        "46",
+        "4",
+        "102",
+        "43"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Upload of our contact spreadsheet stops at a malformed date",
+      "label": "import",
+      "hits": [
+        "43",
+        "84",
+        "4",
+        "46",
+        "102"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Upload of our contact spreadsheet stops at a malformed date",
+      "label": "import",
+      "hits": [
+        "46",
+        "102",
+        "84",
+        "4",
+        "43"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Upload of our contact spreadsheet stops at a malformed date",
+      "label": "import",
+      "hits": [
+        "43",
+        "84",
+        "4",
+        "46",
+        "102"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Android app disappears as soon as I tap the icon",
+      "label": "crash",
+      "hits": [
+        "71",
+        "63",
+        "116",
+        "68",
+        "65"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Android app disappears as soon as I tap the icon",
+      "label": "crash",
+      "hits": [
+        "71",
+        "68",
+        "63",
+        "116",
+        "65"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Android app disappears as soon as I tap the icon",
+      "label": "crash",
+      "hits": [
+        "71",
+        "63",
+        "116",
+        "68",
+        "65"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Mobile client crashes on launch after upgrade",
+      "label": "crash",
+      "hits": [
+        "71",
+        "63",
+        "65",
+        "68",
+        "116"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Mobile client crashes on launch after upgrade",
+      "label": "crash",
+      "hits": [
+        "65",
+        "71",
+        "63",
+        "85",
+        "95"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Mobile client crashes on launch after upgrade",
+      "label": "crash",
+      "hits": [
+        "71",
+        "63",
+        "65",
+        "68",
+        "116"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Application quits at the splash screen on my phone",
+      "label": "crash",
+      "hits": [
+        "71",
+        "63",
+        "65",
+        "116",
+        "68"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Application quits at the splash screen on my phone",
+      "label": "crash",
+      "hits": [
+        "71",
+        "68",
+        "63",
+        "116",
+        "65"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Application quits at the splash screen on my phone",
+      "label": "crash",
+      "hits": [
+        "71",
+        "63",
+        "65",
+        "116",
+        "68"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Cannot start app on Android because it immediately closes",
+      "label": "crash",
+      "hits": [
+        "71",
+        "63",
+        "116",
+        "68",
+        "65"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Cannot start app on Android because it immediately closes",
+      "label": "crash",
+      "hits": [
+        "71",
+        "68",
+        "63",
+        "116",
+        "65"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Cannot start app on Android because it immediately closes",
+      "label": "crash",
+      "hits": [
+        "71",
+        "63",
+        "116",
+        "68",
+        "65"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Opening the mobile application sends me back to the home screen",
+      "label": "crash",
+      "hits": [
+        "63",
+        "71",
+        "65",
+        "116",
+        "68"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Opening the mobile application sends me back to the home screen",
+      "label": "crash",
+      "hits": [
+        "71",
+        "63",
+        "65",
+        "105",
+        "64"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Opening the mobile application sends me back to the home screen",
+      "label": "crash",
+      "hits": [
+        "63",
+        "71",
+        "65",
+        "116",
+        "68"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Monday morning roundup never came",
+      "label": "digest",
+      "hits": [
+        "52",
+        "12",
+        "75",
+        "96",
+        "38"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Monday morning roundup never came",
+      "label": "digest",
+      "hits": [
+        "12",
+        "22",
+        "52",
+        "39",
+        "38"
+      ],
+      "recall_at_5": 0.6,
+      "precision_at_5": 0.6,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Monday morning roundup never came",
+      "label": "digest",
+      "hits": [
+        "52",
+        "12",
+        "75",
+        "96",
+        "38"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Weekly summary email was not sent to the team",
+      "label": "digest",
+      "hits": [
+        "52",
+        "75",
+        "12",
+        "96",
+        "38"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Weekly summary email was not sent to the team",
+      "label": "digest",
+      "hits": [
+        "52",
+        "96",
+        "12",
+        "75",
+        "38"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Weekly summary email was not sent to the team",
+      "label": "digest",
+      "hits": [
+        "52",
+        "75",
+        "12",
+        "96",
+        "38"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "No scheduled digest in my inbox this week",
+      "label": "digest",
+      "hits": [
+        "52",
+        "96",
+        "75",
+        "12",
+        "22"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "No scheduled digest in my inbox this week",
+      "label": "digest",
+      "hits": [
+        "52",
+        "96",
+        "75",
+        "39",
+        "38"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "No scheduled digest in my inbox this week",
+      "label": "digest",
+      "hits": [
+        "52",
+        "96",
+        "75",
+        "12",
+        "22"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "Recurring Monday report skipped delivery",
+      "label": "digest",
+      "hits": [
+        "12",
+        "52",
+        "96",
+        "38",
+        "75"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "Recurring Monday report skipped delivery",
+      "label": "digest",
+      "hits": [
+        "12",
+        "52",
+        "38",
+        "96",
+        "75"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "Recurring Monday report skipped delivery",
+      "label": "digest",
+      "hits": [
+        "12",
+        "52",
+        "96",
+        "38",
+        "75"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Auto",
+      "query": "The weekly report stopped arriving by email",
+      "label": "digest",
+      "hits": [
+        "52",
+        "12",
+        "96",
+        "75",
+        "38"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "Original keyword",
+      "query": "The weekly report stopped arriving by email",
+      "label": "digest",
+      "hits": [
+        "52",
+        "96",
+        "12",
+        "22",
+        "75"
+      ],
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "MiniLM",
+      "query": "The weekly report stopped arriving by email",
+      "label": "digest",
+      "hits": [
+        "52",
+        "12",
+        "96",
+        "75",
+        "38"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr_at_5": 1.0
+    }
+  ]
+}

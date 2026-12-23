@@ -1,0 +1,124 @@
+name: omnicopy-production
+x-environment: &environment
+  DATABASE_URL: postgresql+asyncpg://omnicopy:${POSTGRES_PASSWORD:?required}@postgres:5432/omnicopy
+  REDIS_URL: redis://redis:6379/0
+  CHROMA_HOST: chroma
+  CHROMA_PORT: 8000
+  SECRET_KEY: ${SECRET_KEY:?required}
+  GROQ_API_KEY: ${GROQ_API_KEY:?required}
+  OMNICOPY_MODEL: ${OMNICOPY_MODEL:-groq:openai/gpt-oss-20b}
+  EVALUATOR_MODEL: ${EVALUATOR_MODEL:-}
+  MODEL_PRICES_JSON: ${MODEL_PRICES_JSON:-}
+  RETRIEVAL_MODE: ${RETRIEVAL_MODE:-auto}
+  METRICS_TOKEN: ${METRICS_TOKEN:?required}
+  ALLOW_SIGNUP: ${ALLOW_SIGNUP:-false}
+  ANONYMIZED_TELEMETRY: "FALSE"
+  OTEL_EXPORTER_OTLP_ENDPOINT: ${OTEL_EXPORTER_OTLP_ENDPOINT:-}
+x-app: &app
+  build: .
+  environment: *environment
+  restart: unless-stopped
+  init: true
+  security_opt: ["no-new-privileges:true"]
+  volumes:
+    - models:/home/omnicopy/.cache
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: omnicopy
+      POSTGRES_DB: omnicopy
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?required}
+    volumes: ["pg:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD","pg_isready","-U","omnicopy"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server","--appendonly","yes"]
+    volumes: ["queue:/data"]
+    healthcheck:
+      test: ["CMD","redis-cli","ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  chroma:
+    image: chromadb/chroma:1.5.9
+    restart: unless-stopped
+    environment:
+      ANONYMIZED_TELEMETRY: "FALSE"
+      IS_PERSISTENT: "TRUE"
+      PERSIST_DIRECTORY: /data
+    volumes: ["vectors:/data"]
+  api:
+    <<: *app
+    command: ["sh","-ec","alembic upgrade head && exec uvicorn app.main:app --host 0.0.0.0 --port 8000 --proxy-headers --forwarded-allow-ips='*' --no-access-log"]
+    depends_on:
+      postgres: {condition: service_healthy}
+      redis: {condition: service_healthy}
+      chroma: {condition: service_started}
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request;urllib.request.urlopen('http://localhost:8000/health/ready',timeout=7)"]
+      start_period: 45s
+      interval: 10s
+      timeout: 9s
+      retries: 12
+  worker:
+    <<: *app
+    command: ["celery","-A","app.core.celery_app.celery_app","worker","--loglevel=WARNING","--concurrency=2","--prefetch-multiplier=1"]
+    depends_on:
+      api: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD-SHELL","celery -A app.core.celery_app.celery_app inspect ping -d celery@$$HOSTNAME --timeout 5 | grep -q pong"]
+      interval: 45s
+      timeout: 15s
+      retries: 4
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports: ["80:80","443:443"]
+    environment:
+      DOMAIN: ${DOMAIN:?required}
+    volumes: ["./ops/Caddyfile:/etc/caddy/Caddyfile:ro","tls:/data"]
+    depends_on:
+      api: {condition: service_healthy}
+  backup:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      PGHOST: postgres
+      PGUSER: omnicopy
+      PGDATABASE: omnicopy
+      PGPASSWORD: ${POSTGRES_PASSWORD:?required}
+    volumes: ["./ops/backup.sh:/backup.sh:ro","./backups:/backups"]
+    command: ["sh","-ec","while true; do sh /backup.sh; sleep 86400; done"]
+    depends_on:
+      postgres: {condition: service_healthy}
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    profiles: [monitoring]
+    restart: unless-stopped
+    user: "0:0"
+    volumes: ["./ops/prometheus.yml:/etc/prometheus/prometheus.yml:ro","./ops/metrics.key:/run/metrics.key:ro","metrics:/prometheus"]
+  grafana:
+    image: grafana/grafana:12.1.1
+    profiles: [monitoring]
+    restart: unless-stopped
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWORD:?required}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+    ports: ["127.0.0.1:3000:3000"]
+    volumes: ["grafana:/var/lib/grafana","./ops/datasource.yml:/etc/grafana/provisioning/datasources/default.yml:ro"]
+volumes:
+  pg: {}
+  queue: {}
+  vectors: {}
+  models: {}
+  tls: {}
+  grafana: {}
+  metrics: {}

@@ -1,0 +1,30 @@
+name: Deploy OmniCopy
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: production
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m pytest -q
+      - name: Deploy the tested commit on a configured server
+        env:
+          TARGET: ${{ secrets.DEPLOY_TARGET }}
+          HOST_KEY: ${{ secrets.SSH_KNOWN_HOSTS }}
+          DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
+        run: |
+          set -eu
+          umask 077
+          mkdir -p ~/.ssh
+          printf '%s\n' "$HOST_KEY" > ~/.ssh/known_hosts
+          printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/deploy
+          ssh -i ~/.ssh/deploy -o BatchMode=yes -o StrictHostKeyChecking=yes "$TARGET" "cd /srv/omnicopy && git fetch origin main && git merge --ff-only $GITHUB_SHA && test \$(git rev-parse HEAD) = $GITHUB_SHA && sh ops/deploy.sh"

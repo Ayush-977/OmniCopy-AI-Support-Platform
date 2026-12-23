@@ -1,0 +1,16 @@
+{$DOMAIN} {
+    header {
+        Strict-Transport-Security "max-age=31536000"
+        X-Content-Type-Options "nosniff"
+        Referrer-Policy "no-referrer"
+        Content-Security-Policy "default-src 'self'; script-src 'self' 'sha256-DIm7WJS6ZKDYe5qFLPy+h4JFI9Bol5QmYC57mt3Fb00='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none'; object-src 'none'; base-uri 'self'"
+    }
+    request_body {
+        max_size 256KB
+    }
+    @private path /metrics* /docs* /redoc* /openapi.json
+    respond @private 404
+    reverse_proxy api:8000 {
+        flush_interval -1
+    }
+}

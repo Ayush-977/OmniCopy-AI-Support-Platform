@@ -1,0 +1,15 @@
+{
+  "requests": 160,
+  "concurrency": 8,
+  "routes": [
+    "/tickets",
+    "/analytics/dashboard",
+    "/operations",
+    "/auth/me"
+  ],
+  "errors": 0,
+  "rps": 262.25,
+  "p50_ms": 25.89,
+  "p95_ms": 57.26,
+  "p99_ms": 68.98
+}
