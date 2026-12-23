@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="608" viewBox="0 0 1080 608" role="img" aria-labelledby="title description">
+  <title id="title">OmniCopy production architecture</title>
+  <desc id="description">Caddy routes browser requests to FastAPI. The API runs interactive requests and queues background jobs through Redis for Celery. Both processes use the same Python services to access PostgreSQL, ChromaDB and the optional Groq model provider.</desc>
+  <defs>
+    <marker id="tip" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1L7 4L1 7" fill="none" stroke="#64718e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      text {font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; fill:#17213e}
+      .name {font-size:23px; font-weight:700}
+      .desc {font-size:18px; fill:#455575}
+      .node {fill:#fff;stroke:#d6dfed;stroke-width:1.5}
+      .icon {stroke:#5b50de; stroke-width:2; fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .link {stroke:#64718e;stroke-width:2.4;fill:none;stroke-linejoin:round;marker-end:url(#tip)}
+      .note {font-size:17px;fill:#495875;font-weight:500}
+    </style>
+  </defs>
+  <rect width="1080" height="608" rx="22" fill="#f6f8fc"/>
+  <path class="link" d="M330 80H386"/>
+  <path class="link" d="M690 80H746"/>
+  <path class="link" d="M900 213H694"/>
+  <path class="link" d="M390 213H334"/>
+  <path class="link" d="M180 265V333"/>
+  <path class="link" d="M900 132V333"/>
+  <circle cx="900" cy="213" r="5" fill="#64718e"/>
+  <text x="791" y="201" text-anchor="middle" class="note">Queue jobs</text>
+  <text x="198" y="306" class="note">Background tasks</text>
+  <text x="882" y="306" text-anchor="end" class="note">Interactive requests</text>
+  <path class="link" d="M180 440V472"/>
+  <path class="link" d="M540 440V472"/>
+  <path class="link" d="M900 440V472"/>
+  <g transform="translate(30 28)">
+    <rect class="node" width="300" height="104" rx="16"/>
+    <g transform="translate(20 20)" class="icon"><rect x="1" y="2" width="27" height="22" rx="3"/><path d="M2 9H28M6 5.5h1m4 0h1"/></g>
+    <text x="60" y="42" class="name">Browser</text>
+    <text x="20" y="77" class="desc">Dashboard and ticket views</text>
+  </g>
+  <g transform="translate(390 28)">
+    <rect class="node" width="300" height="104" rx="16"/>
+    <g transform="translate(20 20)" class="icon"><rect x="4" y="11" width="21" height="15" rx="3"/><path d="M8 11V7a6.5 6.5 0 0 1 13 0v4M14.5 17v3"/></g>
+    <text x="60" y="42" class="name">Caddy</text>
+    <text x="20" y="77" class="desc">HTTPS reverse proxy</text>
+  </g>
+  <g transform="translate(750 28)">
+    <rect class="node" width="300" height="104" rx="16"/>
+    <g transform="translate(20 20)" class="icon"><path d="M8 5L1 14L8 23M21 5L28 14L21 23M18 2L11 26"/></g>
+    <text x="60" y="42" class="name">FastAPI</text>
+    <text x="20" y="77" class="desc">Web assets, auth and API</text>
+  </g>
+  <g transform="translate(390 161)">
+    <rect class="node" width="300" height="104" rx="16"/>
+    <g transform="translate(20 20)" class="icon"><path d="M1 8L14 2L27 8L14 14ZM1 14L14 20L27 14M1 20L14 26L27 20"/></g>
+    <text x="60" y="42" class="name">Redis</text>
+    <text x="20" y="77" class="desc">Task broker and search cache</text>
+  </g>
+  <g transform="translate(30 161)">
+    <rect class="node" width="300" height="104" rx="16"/>
+    <g transform="translate(20 20)" class="icon"><path d="M2 13a12 12 0 0 1 22-6l2 3m0-8v8h-8M26 15a12 12 0 0 1-22 6l-2-3m0 8v-8h8"/></g>
+    <text x="60" y="42" class="name">Celery worker</text>
+    <text x="20" y="77" class="desc">Ticket indexing and reports</text>
+  </g>
+  <rect x="30" y="337" width="1020" height="103" rx="16" fill="#5145bf"/>
+  <g text-anchor="middle">
+    <text x="540" y="379" class="name" style="fill:white">Shared Python services</text>
+    <text x="540" y="414" font-size="20" style="fill:#f2f0ff">Ticket access   ·   Hybrid retrieval   ·   Citation checks   ·   Evidence scoring</text>
+  </g>
+  <g transform="translate(30 476)">
+    <rect class="node" width="300" height="104" rx="16"/>
+    <g transform="translate(20 20)" class="icon" style="stroke:#008572"><ellipse cx="14" cy="6" rx="12" ry="5"/><path d="M2 6V22a12 5 0 0 0 24 0V6M2 14a12 5 0 0 0 24 0"/></g>
+    <text x="60" y="42" class="name">PostgreSQL</text>
+    <text x="20" y="77" class="desc">Tickets, articles and reports</text>
+  </g>
+  <g transform="translate(390 476)">
+    <rect class="node" width="300" height="104" rx="16"/>
+    <g transform="translate(20 20)" class="icon" style="stroke:#008572"><circle cx="12" cy="12" r="10"/><path d="M19 19L27 27M7 12H8M13 8H14M14 15H15"/></g>
+    <text x="60" y="42" class="name">ChromaDB</text>
+    <text x="20" y="77" class="desc">Ticket vector index</text>
+  </g>
+  <g transform="translate(750 476)">
+    <rect class="node" width="300" height="104" rx="16"/>
+    <g transform="translate(20 20)" class="icon" style="stroke:#ac6104"><path d="M12 2Q13 13 23 15Q13 16 12 27Q11 16 1 15Q11 13 12 2ZM24 1V9M20 5H28"/></g>
+    <text x="60" y="42" class="name">Groq API</text>
+    <text x="20" y="77" class="desc">Optional AI reports and chat</text>
+  </g>
+</svg>

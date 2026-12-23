@@ -1,11 +1,34 @@
 # OmniCopy 2.1
 
-OmniCopy is a support workspace for tracking incidents, looking up earlier fixes, and reviewing AI troubleshooting suggestions. FastAPI serves the new frontend directly. No Node.js build, CDN or separate frontend process is needed.
+OmniCopy helps support teams triage tickets, find earlier fixes and check the evidence behind AI troubleshooting suggestions.
 
-**Server deployment** is covered in [DEPLOYMENT.md](DEPLOYMENT.md). [Evaluation guide](evaluation/README.md) includes both retrieval runs, raw result locations, load testing and the human review workflow.
+[Quick start](#start-here) · [Architecture](#architecture) · [Retrieval and scoring](KNOWLEDGE.md) · [Benchmarks](evaluation/README.md) · [Deployment](DEPLOYMENT.md)
+
+![OmniCopy dashboard with ticket counts, a 14-day activity chart, priority distribution and recent tickets](docs/images/dashboard.png)
+
+*The demo workspace uses fictional tickets. Choose **Explore demo workspace** on the sign-in page to try it without an API key.*
+
+<details>
+<summary><strong>View a sample AI report for a Google SSO sign-in issue</strong></summary>
+
+The first check cites a troubleshooting guide. The suggested checks have supporting evidence, but the cause is still unconfirmed. Expand the score breakdown in the app to see why this example scores 50 out of 100.
+
+![Sample report showing a browser profile check, expected results, a cited guide and an evidence score of 50 out of 100](docs/images/ai-report.png)
+
+</details>
+
+## Architecture
+
+In the [production deployment](compose.production.yml), Caddy forwards HTTPS requests to FastAPI. FastAPI serves the browser interface directly and sends background jobs through Redis to a Celery worker.
+
+![Production architecture showing the browser, Caddy, FastAPI, Redis and Celery, with shared Python services accessing PostgreSQL, ChromaDB and the optional Groq API](docs/images/architecture.svg)
+
+- **Retrieval.** OmniCopy combines keyword search with semantic matches from the ticket index in ChromaDB. PostgreSQL stores private knowledge articles and their embeddings.
+- **AI reports.** When Groq is enabled, OmniCopy sends relevant context to the model, checks citations and calculates the evidence score in Python. The score measures how much evidence supports the advice.
+- **Local mode.** The [desktop launcher](run_local.py) uses SQLite and BM25 search. The frontend needs no Node.js build, CDN or separate server.
 
 ## What changed
- 
+
 - **Knowledge base** adds private text and Markdown guides to reports and chat. The revised confidence score uses checked citations, prior fixes and review results. Read the [retrieval and scoring guide](KNOWLEDGE.md) for weights, limits and upgrade steps.
 
 - **Team queue** supports one team per account, administrators, agents, customers, invitations, explicit sharing, assignment and audit history. Reports and conversations remain owner-only.
