@@ -162,6 +162,7 @@ function exampleWorkspace() {
       { ...user, role: "ADMIN" },
       { id: 2, name: "Maya Rao", role: "AGENT" },
     ];
+  const library = sampleLibrary();
   const audit = [];
   function event(action, ticket_id) {
     audit.unshift({
@@ -173,6 +174,7 @@ function exampleWorkspace() {
   }
   async function request(path, method, data, emit, signal) {
     const [_, area, id, action] = path.split("/");
+    if (area === "knowledge") return library.request(path, method, data);
     if (area === "team") {
       if (method === "GET")
         return {
@@ -290,6 +292,7 @@ function exampleWorkspace() {
         review: {
           ...data,
           version: "demo",
+          rubric: "evidence-v2",
           level: r.confidence.level,
           actual: t.resolution,
           suggested: checks[data.step],
@@ -318,10 +321,17 @@ function exampleWorkspace() {
         messages: [],
       };
       if (!data.conversation_id) conversations.unshift(c);
-      const reply =
-        "Sample reply for “" +
-        t.title +
-        "”\n\nStart by recording the exact time and any visible error. Does this affect one person or the whole workspace?";
+      const hit = library.find(data.message + " " + t.title)[0];
+      const reply = hit
+        ? "Sample reference · " +
+          hit.title +
+          " · Section " +
+          hit.section +
+          "\n\n" +
+          hit.excerpt
+        : "Sample reply for “" +
+          t.title +
+          "”\n\nStart by recording the exact time and any visible error. Does this affect one person or the whole workspace?";
       for (const delta of reply.match(/[\s\S]{1,34}/g)) {
         await wait();
         emit("chat_delta", { delta });
@@ -340,7 +350,7 @@ function exampleWorkspace() {
         await wait();
         emit("progress", { message });
       }
-      const report = sampleReport(t, time);
+      const report = sampleReport(t, time, library);
       emit("suggestion_snapshot", {
         snapshot: report.suggestions.incident_summary,
       });
@@ -365,13 +375,13 @@ function exampleWorkspace() {
     return t;
   }
   if (window.OMNI_PREVIEW)
-    reports[1085] = sampleReport(items[0], new Date().toISOString());
+    reports[1085] = sampleReport(items[0], new Date().toISOString(), library);
   return { request };
 }
 
 // The first ticket demonstrates how the finished report reads. Other tickets
 // use a generic template so custom demo text never acquires invented facts.
-function sampleReport(ticket, time) {
+function sampleReport(ticket, time, library) {
   const sso =
     ticket.id === 1085 &&
     ticket.title === "Unable to sign in with Google SSO" &&
@@ -505,7 +515,15 @@ function sampleReport(ticket, time) {
         escalation_criteria:
           "If the issue blocks other users, send the scope and recent observations to the service owner.",
       };
+  const found = library.find(ticket.title + " " + ticket.description);
+  const guide = sso && found.find((r) => r.article_id === "sample1");
+  const sources = guide ? [{ ...guide, ref: "K1", supported: true }] : [];
+  if (guide)
+    for (const step of suggestions.initial_steps.slice(0, 2))
+      step.suggestion.knowledge_refs = ["K1"];
+  const total = sso ? 35 + (guide ? 15 : 0) : null;
   return {
+    knowledge: { retrieved: found.length, sources },
     generated_at: time,
     run_id: "demo-" + ticket.id,
     assessment: {
@@ -519,19 +537,25 @@ function sampleReport(ticket, time) {
       questions: sso ? ["Does sign-in work in a private browser window?"] : [],
     },
     confidence: {
-      score: 11,
-      level: "LOW",
+      score: total,
+      raw_score: total,
+      rubric: "evidence-v2",
+      level: total === null ? "UNKNOWN" : total < 40 ? "LOW" : "MEDIUM",
       evaluation_status: "COMPLETE",
       evaluated_count: 0,
       total_count: 0,
-      reason: "Illustrative evidence score for the preview.",
-      score_breakdown: {
-        ticket_clarity: 11,
-        historical_similarity: 0,
-        relevant_resolution: 0,
-        evidence_consistency: 0,
-        diagnostic_specificity: 0,
-      },
+      reason: sso
+        ? "The checks are supported. A specific error or log observation would help identify the cause."
+        : "This scripted example has no AI review. Generate a live report for an evidence score.",
+      score_breakdown: sso
+        ? {
+            ticket_clarity: 20,
+            diagnostic_specificity: 3,
+            relevant_resolution: 0,
+            knowledge_support: guide ? 15 : 0,
+            review_support: 12,
+          }
+        : {},
     },
     validation: {
       status: sso ? "COMPLETED" : "UNVERIFIED",

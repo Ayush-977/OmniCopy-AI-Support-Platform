@@ -88,6 +88,7 @@ async def review(
         elapsed_ms=metrics.get("elapsed_ms"),
         usd=metrics.get("usd"),
         version=r["prompt_version"],
+        rubric=r["confidence"].get("rubric", "legacy"),
         score=r["confidence"]["score"],
         level=r["confidence"]["level"],
         actual=ticket.resolution,

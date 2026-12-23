@@ -1,10 +1,12 @@
-# OmniCopy 2.0
+# OmniCopy 2.1
 
 OmniCopy is a support workspace for tracking incidents, looking up earlier fixes, and reviewing AI troubleshooting suggestions. FastAPI serves the new frontend directly. No Node.js build, CDN or separate frontend process is needed.
 
 **Server deployment** is covered in [DEPLOYMENT.md](DEPLOYMENT.md). [Evaluation guide](evaluation/README.md) includes both retrieval runs, raw result locations, load testing and the human review workflow.
 
 ## What changed
+ 
+- **Knowledge base** adds private text and Markdown guides to reports and chat. The revised confidence score uses checked citations, prior fixes and review results. Read the [retrieval and scoring guide](KNOWLEDGE.md) for weights, limits and upgrade steps.
 
 - **Team queue** supports one team per account, administrators, agents, customers, invitations, explicit sharing, assignment and audit history. Reports and conversations remain owner-only.
 - **AI report** checks related cases, validates source IDs and separates evidence strength, cause support and step review. The overview can ask for missing details through a rule-based LangGraph flow. Conflict detection flags opposite enable and disable instructions for a named setting. It cannot identify every contradiction.

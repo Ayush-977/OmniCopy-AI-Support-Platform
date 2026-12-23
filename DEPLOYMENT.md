@@ -1,4 +1,4 @@
-# Deploy OmniCopy 2
+# Deploy OmniCopy 2.1
 
 This release targets one Linux server. The hosted preview uses scripted data. Accounts, team sharing, PostgreSQL, live chat and background processing run on your server. The local desktop launcher uses its own SQLite database.
 

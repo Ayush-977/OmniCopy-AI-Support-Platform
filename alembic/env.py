@@ -7,6 +7,7 @@ from sqlalchemy import create_engine, pool
 from app.core.config import settings
 from app.models.base import Base
 import app.models.platform
+import app.models.knowledge
 from app.models.user import User
 from app.models.ticket import Ticket
 from app.models.feedback import TicketFeedback

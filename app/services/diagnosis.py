@@ -1,4 +1,5 @@
 import re
+from app.services.knowledge import checked_sources
 from typing import TypedDict
 
 from langgraph.graph import END, START, StateGraph
@@ -57,22 +58,10 @@ def diagnosis(text):
     return {"questions": result["questions"][:3], "next_step": result["next_step"]}
 
 
-def assess(text, items, history):
+def assess(text, items, history, passages=None):
     valid = {int(t["ticket_id"]) for t in history if t.get("relevance") == "RELEVANT"}
     changes = {}
     rejected = 0
-    for t in history:
-        if t.get("resolution") and t.get("relevance") == "RELEVANT":
-            for verb, object_ in re.findall(
-                r"\b(enable[d]?|disable[d]?) (?:the )?([a-z0-9_-]+)",
-                t["resolution"].lower(),
-            ):
-                changes.setdefault(object_, set()).add(verb.startswith("enable"))
-    conflicts = [
-        f"Previous fixes disagree on whether to enable {k}. Verify the current setting."
-        for k, v in changes.items()
-        if len(v) > 1
-    ]
     for group in ("likely_causes", "initial_steps", "further_investigation"):
         for row in items[group]:
             s = row["suggestion"]
@@ -90,10 +79,30 @@ def assess(text, items, history):
                     )
                 if "status" in s:
                     s["status"] = "UNVERIFIED"
+    knowledge = checked_sources(items, passages or [])
+    rejected += knowledge["rejected"]
+    sources = [
+        t["resolution"]
+        for t in history
+        if t.get("resolution") and t.get("relevance") == "RELEVANT"
+    ]
+    refs = {r["ref"] for r in knowledge["sources"]}
+    sources.extend(r["excerpt"] for r in (passages or []) if r["ref"] in refs)
+    for source in sources:
+        for verb, object_ in re.findall(
+            r"\b(enable[d]?|disable[d]?) (?:the )?([a-z0-9_-]+)", source.casefold()
+        ):
+            changes.setdefault(object_, set()).add(verb.startswith("enable"))
+    conflicts = [
+        f"Sources disagree on whether to enable {k}. Verify the current setting."
+        for k, v in changes.items()
+        if len(v) > 1
+    ]
     steps = items["initial_steps"]
     backed = any(c["status"] == "SUPPORTED" for c in items["likely_causes"])
     return dict(
         **diagnosis(text),
+        knowledge=knowledge,
         rejected_citations=rejected,
         sources=sorted(valid),
         conflicts=conflicts,

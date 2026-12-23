@@ -14,7 +14,7 @@ from opentelemetry import trace
 from prometheus_client import Counter, Histogram
 from pydantic_ai.exceptions import ModelRateLimitError
 
-PROMPT_VERSION = "support-v3"
+PROMPT_VERSION = "support-v4-rag"
 MODEL = os.getenv("OMNICOPY_MODEL", "groq:openai/gpt-oss-20b")
 EVAL = os.getenv("EVALUATOR_MODEL") or MODEL
 current = ContextVar("metrics", default=None)

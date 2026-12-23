@@ -107,9 +107,9 @@ def test_confidence_has_expected_breakdown_and_does_not_exceed_100():
     assert result["confidence_level"] in {"LOW", "MEDIUM", "HIGH"}
     assert set(result["score_breakdown"]) == {
         "ticket_clarity",
-        "historical_similarity",
+        "knowledge_support",
         "relevant_resolution",
-        "evidence_consistency",
+        "review_support",
         "diagnostic_specificity",
     }
 

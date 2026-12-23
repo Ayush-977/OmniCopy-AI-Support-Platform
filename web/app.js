@@ -160,7 +160,7 @@ function shell() {
   app.innerHTML = `<div class="scrim" data-action="menu"></div><aside>
  <div class="row between"><a href="#dashboard">${brand}</a>${tool("menu", "X", "Close menu")}</div>
  <nav><h3>Workspace</h3>${nav("dashboard", "LayoutDashboard", "Dashboard")}${nav("tickets", "Ticket", "Tickets", '<small id="count"></small>')}${nav("assistant", "Sparkles", "AI Assistant")}${nav("analytics", "ChartNoAxesCombined", "Analytics")}
- ${nav("team", "Headphones", "Team queue") + nav("operations", "Activity", "AI operations")}${nav("benchmarks", "CircleGauge", "Benchmarks")}
+ ${nav("knowledge", "BookOpen", "Knowledge base")}${nav("team", "Headphones", "Team queue") + nav("operations", "Activity", "AI operations")}${nav("benchmarks", "CircleGauge", "Benchmarks")}
  <hr><h3>Quick views</h3>
  ${nav("tickets/important", "Flame", "High priority")}${nav("tickets/IN_PROGRESS", "Timer", "In progress")}${nav("tickets/RESOLVED", "CircleCheck", "Resolved")}</nav>
  <div class="spacer"></div>
@@ -250,6 +250,7 @@ function render() {
     ticketsPage();
   } else if (route === "ticket") ticketPage().catch(showError);
   else if (route === "assistant") assistantPage();
+  else if (route === "knowledge") knowledgePage().catch(showError);
   else if (route === "benchmarks") benchmarks();
   else if (route === "team") team().catch(showError);
   else if (route === "operations") operations().catch(showError);
@@ -615,7 +616,8 @@ document.addEventListener("submit", async (e) => {
         sessionStorage.setItem("omni-session", state.token);
       } catch {}
       await start(false);
-    } else if (form.id.startsWith("op-"))
+    } else if (form.id.startsWith("kb-")) await knowledgeSubmit(form.id, data);
+    else if (form.id.startsWith("op-"))
       await platformSubmit(form.id.slice(3), data);
     else await ticketSubmit(form.id, data);
   } catch (err) {

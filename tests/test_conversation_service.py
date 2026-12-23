@@ -1,4 +1,3 @@
-
 from datetime import UTC, datetime, timedelta
 from unittest.mock import AsyncMock
 from types import SimpleNamespace
@@ -51,6 +50,9 @@ class FakeDatabase:
     async def rollback(self):
         pass
 
+    async def scalars(self, statement):
+        return FakeResult([])
+
     async def execute(self, statement):
         # Return messages newest first, like the service query.
         return FakeResult(list(reversed(self.messages)))
@@ -66,32 +68,22 @@ async def test_chat_saves_fallback_when_ai_generation_fails(monkeypatch):
         description="I am unable to login",
         status="OPEN",
         priority="MEDIUM",
-        resolution=None
+        resolution=None,
     )
 
     monkeypatch.setattr(
-        conversation_service,
-        "get_ticket_by_id",
-        AsyncMock(return_value=ticket)
+        conversation_service, "get_ticket_by_id", AsyncMock(return_value=ticket)
     )
 
-    ai_mock = AsyncMock(
-        side_effect=RuntimeError("Simulated Groq failure")
-    )
+    ai_mock = AsyncMock(side_effect=RuntimeError("Simulated Groq failure"))
 
-    monkeypatch.setattr(
-        conversation_service.conversation_agent,
-        "run",
-        ai_mock
-    )
+    monkeypatch.setattr(conversation_service.conversation_agent, "run", ai_mock)
 
     response = await conversation_service.chat_with_ticket(
         ticket_id=6,
         user_id=2,
-        data=ChatMessageCreate(
-            message="Can you help me fix my login issue?"
-        ),
-        db=db
+        data=ChatMessageCreate(message="Can you help me fix my login issue?"),
+        db=db,
     )
 
     # AI was called and failed.

@@ -149,6 +149,29 @@ with tempfile.TemporaryDirectory() as work, socket.socket() as port_picker:
                     assert (
                         p.evaluate("document.documentElement.scrollWidth") <= width
                     ), width
+                click("[data-nav=knowledge]")
+                act("addArticle")
+                p.locator("#kb-file").set_input_files(
+                    {
+                        "name": "Incident handbook.md",
+                        "mimeType": "text/markdown",
+                        "buffer": b"Calendar synchronization guide. Compare the exported records before restarting synchronization.",
+                    }
+                )
+                p.wait_for_function(
+                    "document.querySelector('#kb-add textarea').value.length>30"
+                )
+                submit()
+                has("Incident handbook")
+                fill("#kb-search input", "Calendar")
+                click("#kb-search button")
+                click("#kb-results [data-action=readArticle]")
+                wait(".kb-reader .target")
+                p.keyboard.press("Escape")
+                act("deleteArticle")
+                submit()
+                has("No articles yet")
+                print("Private Markdown import, search, passage and deletion OK")
                 click("[data-nav=team]")
                 act("createTeam")
                 fill("dialog [name=name]", "Help desk")

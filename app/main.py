@@ -13,6 +13,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.api.analytics import router as analytics_router
 from app.api.auth import router as auth_router
 from app.api.conversations import router as conversations_router
+from app.api.knowledge import router as knowledge_router
 from app.api.operations import router as operations
 from app.api.team import router as teams
 from app.api.tickets import router as ticket_router
@@ -41,12 +42,13 @@ app = FastAPI(
         "Evidence-aware AI support ticket resolution with ticket "
         "management, historical retrieval, validation, and analytics."
     ),
-    version="2.0.0",
+    version="2.1.0",
     lifespan=lifespan,
 )
 
 app.middleware("http")(guard)
 app.get("/metrics", include_in_schema=False)(metrics)
+app.include_router(knowledge_router)
 app.include_router(teams)
 app.include_router(operations)
 app.include_router(auth_router)

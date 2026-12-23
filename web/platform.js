@@ -145,11 +145,14 @@ async function operations() {
     ) +
     box(
       "Evidence strength and outcomes",
-      `<p>Share of reviewed reports with a correct leading cause, grouped by evidence strength. Unknown outcomes are excluded.</p>` +
+      `<p>Correct leading causes by evidence level under the current scoring rules. Earlier scores and unknown outcomes are excluded.</p>` +
         ["LOW", "MEDIUM", "HIGH"]
           .map((level) => {
             const rows = data.filter(
-                (r) => r.level === level && r.cause !== "unknown",
+                (r) =>
+                  r.rubric === "evidence-v2" &&
+                  r.level === level &&
+                  r.cause !== "unknown",
               ),
               correct = rows.filter((r) => r.cause === "correct").length;
             return line(

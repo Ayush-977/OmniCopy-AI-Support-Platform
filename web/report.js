@@ -1,6 +1,6 @@
 // The independent review on each entry takes precedence over the generator's
 // own assessment. Never promote an unreviewed diagnosis to a verified fact.
-const reportDimensions = [
+const originalDimensions = [
   ["ticket_clarity", "Ticket clarity", 20],
   ["historical_similarity", "Similar cases", 20],
   ["relevant_resolution", "Relevant fixes", 30],
@@ -26,6 +26,16 @@ function evidencePanel(c) {
         : "High"
     : "Unknown";
   const scores = c.score_breakdown || {};
+  const modern = c.rubric === "evidence-v2";
+  const reportDimensions = modern
+    ? [
+        ["ticket_clarity", "Incident details", 20],
+        ["diagnostic_specificity", "Technical signs", 15],
+        ["relevant_resolution", "Prior fixes", 25],
+        ["knowledge_support", "Cited articles", 20],
+        ["review_support", "Reviewed advice", 20],
+      ]
+    : originalDimensions;
   const capped =
     available &&
     reportDimensions.every(([k]) => Number.isFinite(scores[k])) &&
@@ -43,7 +53,7 @@ function evidencePanel(c) {
  <div class="dial"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="35"/><circle cx="40" cy="40" r="35" pathLength="100" stroke-dasharray="${score} 100"/></svg><div>${available ? score : "–"}<small>/ 100</small></div></div>
  <div><b>${level}${available ? " evidence" : ""}</b><p>${!available ? "No score was saved." : score < 40 ? "Gather more evidence before choosing a fix." : score < 80 ? "Verify the cause before making changes." : "Confirm the cause against current observations."}</p></div></div>
  <details class="breakdown-report" ${reportMode.matches ? "" : "open"}><summary>Score breakdown ${icon("ChevronDown", 16)}</summary>${bars}
- ${capped ? "<p>Limited diagnostic detail caps the final score below the sum of these values.</p>" : ""}
+ ${modern ? `<div class="kb-reason"><b>${capped ? "Score limited from " + Number(c.raw_score) + " to " + score : "How to read this score"}</b><p>${esc(c.reason)}</p></div>` : capped ? "<p>Evidence limits lowered this earlier score.</p>" : ""}
  <p>The score measures how much evidence is available. It cannot tell you how likely a cause is.</p></details></section>`;
 }
 function reviewSummary(c, v) {
@@ -79,7 +89,7 @@ function reviewReason(item) {
       : status === "UNVERIFIED"
         ? "Needs verification."
         : "Why this helps";
-  return `<div class="reason reason-${status}">${icon(status === "SUPPORTED" ? "CircleCheck" : "Info", 15)}<div><b>${prefix}</b><span>${reportText(item.reason, "No review details are available.")} ${citations(item.suggestion?.source_ticket_ids)}</span></div></div>`;
+  return `<div class="reason reason-${status}">${icon(status === "SUPPORTED" ? "CircleCheck" : "Info", 15)}<div><b>${prefix}</b><span>${reportText(item.reason, "No review details are available.")} ${citations(item.suggestion?.source_ticket_ids)}${referenceLinks(item)}</span></div></div>`;
 }
 function stepCard(item, index, first) {
   const step = item.suggestion || {};
@@ -104,6 +114,7 @@ function findings(items, isCause) {
   if (!items.length) return "";
   const sources = {
     CURRENT_TICKET: "Current ticket",
+    KNOWLEDGE_BASE: "Knowledge base",
     HISTORICAL_TICKETS: "Previous tickets",
     MIXED: "Current and previous tickets",
     GENERAL_KNOWLEDGE: "General knowledge",
@@ -185,7 +196,7 @@ function reportTab() {
  <section class="escalate">${icon("ArrowUpRight", 19)}<div><h2>When to escalate</h2><p>${reportText(s.escalation_criteria || report.escalation_criteria, "No escalation criteria were provided.")}</p></div></section>
  ${findings(s.likely_causes || [], true)}
  ${findings(s.further_investigation || [], false)}
- <section class="report-section history"><h2>Previous resolutions</h2><p>${reportText(s.historical_resolution_summary || report.historical_resolution_summary, "No previous resolution was supplied.")}</p>${history ? "<small>" + history + "</small>" : ""}</section>
+ ${referenceSummary(report)}<section class="report-section history"><h2>Previous resolutions</h2><p>${reportText(s.historical_resolution_summary || report.historical_resolution_summary, "No previous resolution was supplied.")}</p>${history ? "<small>" + history + "</small>" : ""}</section>
  <div class="report-footer"><small>${state.demo ? "Illustrative sample. No AI provider was called." : v.status === "COMPLETED" ? "Automated checks completed. Review the evidence before applying changes." : "Review unverified suggestions before applying changes."}</small>${report.run_id && current().status === "RESOLVED" ? action("reviewFix", "Review actual fix", "ListChecks") : ""}${action("feedback", "Feedback", "ThumbsUp")}</div>
  </div>`;
   $(reportMode.matches ? "#inline-score" : ".ticket-rail").insertAdjacentHTML(

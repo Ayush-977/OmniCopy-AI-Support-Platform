@@ -2699,6 +2699,8 @@ def suggestions_tab(ticket_id):
                         for key, value in (confidence.get("score_breakdown") or {}).items():
                             st.write(f"{key.replace('_', ' ').capitalize()} · {value}")
 
+                for source in (report.get("knowledge") or {}).get("sources", []):
+                    st.caption(f"{source['ref']} · {source['title']} · Section {source['section']}")
                 st.markdown("### Troubleshooting steps")
                 steps = suggestions.get("initial_steps") or []
                 if not steps:

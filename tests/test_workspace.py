@@ -323,3 +323,118 @@ def test_work_queue_duplicate_and_replay(client, monkeypatch):
     assert not client.get("/operations", headers=b).json()["runs"]
     assert client.delete(f"/tickets/{tid}", headers=a).is_success
     assert not client.get("/operations", headers=a).json()["runs"]
+
+
+guide = {
+    "title": "Calendar sync",
+    "text": "If a linked calendar fails to sync, inspect sync logs. Confirm permission to read appointments and compare the last successful import.",
+}
+
+
+def test_private_documents(client):
+    owner, other = login(client, "sam"), login(client, "ari")
+    doc = client.post("/knowledge", json=guide, headers=owner)
+    assert doc.status_code == 201, doc.text
+    path = "/knowledge/" + doc.json()["id"]
+    assert client.get(path, headers=owner).json()["passages"] == [guide["text"]]
+    assert client.post("/knowledge", json=guide, headers=owner).status_code == 409
+    assert client.get("/knowledge", headers=other).json() == []
+    assert client.get(path, headers=other).status_code == 404
+    assert client.delete(path, headers=other).status_code == 404
+    q = "/knowledge/search?q=calendar"
+    assert client.get(q, headers=other).json() == []
+    assert client.get(q, headers=owner).json()[0]["excerpt"] == guide["text"]
+    assert (
+        client.get("/knowledge/search?q=invoice%20billing", headers=owner).json() == []
+    )
+    assert client.delete(path, headers=owner).is_success
+    assert client.get(q, headers=owner).json() == []
+
+
+def test_end_to_end_knowledge(client):
+    from pydantic_ai import capture_run_messages
+
+    owner = login(client, "sara")
+    doc = client.post("/knowledge", json=guide, headers=owner).json()
+    ticket = client.post("/tickets", json=problem, headers=owner).json()
+    path = f"/tickets/{ticket['id']}"
+    report = {
+        "incident_summary": "Calendar sync fails.",
+        "likely_causes": [
+            {
+                "cause": "Disconnected calendar",
+                "evidence": "Investigate sync logs.",
+                "evidence_source": "CURRENT_TICKET",
+                "status": "UNVERIFIED",
+            }
+        ],
+        "initial_steps": [
+            {
+                "step": 1,
+                "action": "Inspect sync logs",
+                "expected_result": "Successful import",
+                "if_result_positive": "Confirm timing",
+                "if_result_negative": "Capture errors",
+                "knowledge_refs": ["K1"],
+            }
+        ],
+        "further_investigation": [],
+        "historical_resolution_summary": "None",
+        "escalation_criteria": "Persistent errors",
+    }
+    review = {
+        "cause_validations": [
+            {"cause_index": 0, "status": "UNVERIFIED", "reason": "No logs"}
+        ],
+        "step_validations": [
+            {
+                "step_number": 1,
+                "status": "SUPPORTED",
+                "reason": "Matches the guide",
+                "grounded_refs": ["K1"],
+            }
+        ],
+    }
+    with (
+        ai_service.suggestion_agent.override(
+            model=TestModel(custom_output_args=report)
+        ),
+        ai_service.suggestion_validation_agent.override(
+            model=TestModel(custom_output_args=review)
+        ),
+        capture_run_messages() as messages,
+    ):
+        result = complete(client.post(path + "/suggestions", headers=owner))
+    assert guide["text"] in str(messages)
+    assert result["knowledge"]["sources"][0]["article_id"] == doc["id"]
+    assert result["confidence"]["score_breakdown"]["knowledge_support"] == 15
+    assert result["suggestions"]["initial_steps"][0]["suggestion"][
+        "knowledge_refs"
+    ] == ["K1"]
+    assert client.get(path + "/report", headers=owner).json() == result
+    with (
+        conversation_service.conversation_agent.override(
+            model=TestModel(custom_output_text="Inspect logs [K1]. See [K8].")
+        ),
+        capture_run_messages() as messages,
+    ):
+        chat = complete(
+            client.post(
+                path + "/chat", headers=owner, json={"message": "What do I check?"}
+            )
+        )
+    assert guide["text"] in str(messages)
+    assert "Calendar sync · section 1" in chat["reply"] and "K8" not in chat["reply"]
+    assert client.delete("/knowledge/" + doc["id"], headers=owner).is_success
+    with (
+        ai_service.suggestion_agent.override(
+            model=TestModel(custom_output_args=report)
+        ),
+        ai_service.suggestion_validation_agent.override(
+            model=TestModel(custom_output_args=review)
+        ),
+    ):
+        second = complete(client.post(path + "/suggestions", headers=owner))
+    assert second["assessment"]["rejected_citations"] == 1
+    assert second["confidence"]["level"] == "LOW" and not second["knowledge"]["sources"]
+    assert second["suggestions"]["initial_steps"][0]["status"] == "UNVERIFIED"
